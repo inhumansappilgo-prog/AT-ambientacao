@@ -1,0 +1,1288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#050506">
+  <meta name="description" content="Ambientação oficial da Fornalha e dos Jovens Defensores na Terra Axial.">
+  <title>MARVEL'S AXIAL // AMBIENTAÇÃO</title>
+
+  <link rel="icon" type="image/png" href="https://i.imgur.com/yiuD6Ad.png">
+  <link rel="apple-touch-icon" href="https://i.imgur.com/yiuD6Ad.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Share+Tech+Mono&family=Teko:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+/* =========================================================
+   MARVEL'S AXIAL // AMBIENTAÇÃO
+========================================================= */
+
+:root{
+  --bg:#050506;--bg-soft:#09090b;--panel:#0d0d10;--panel-2:#111116;
+  --red:#d41034;--red-hot:#ff2a4f;--red-dark:#43000d;
+  --white:#f4eff0;--text:#c8bdc0;--muted:#756a6d;
+  --line:rgba(212,16,52,.22);--rail:292px;
+  --font-display:"Teko",sans-serif;--font-body:"Oswald",sans-serif;--font-mono:"Share Tech Mono",monospace;
+  --ease:cubic-bezier(.2,.75,.2,1);
+  --analog-shadow:.38px 0 rgba(255,35,79,.36),-.38px 0 rgba(77,169,255,.12),0 0 1px rgba(255,255,255,.09),0 0 7px rgba(212,16,52,.05)
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--bg);scroll-padding-top:76px}
+body{min-width:320px;background:radial-gradient(circle at 72% 0,rgba(107,0,20,.11),transparent 34%),var(--bg);color:var(--white);font-family:var(--font-body);line-height:1.68;overflow-x:hidden;text-shadow:var(--analog-shadow);text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;animation:axialTextSignal 8s steps(2,end) infinite}
+body::before{content:"";position:fixed;inset:0;z-index:9997;pointer-events:none;background:repeating-linear-gradient(180deg,transparent 0,transparent 2px,rgba(255,255,255,.025) 3px,rgba(0,0,0,.09) 4px);opacity:.58;mix-blend-mode:screen}
+body::after{content:"";position:fixed;inset:0;z-index:9996;pointer-events:none;background:radial-gradient(circle at center,transparent 50%,rgba(0,0,0,.35) 100%)}
+::selection{color:#fff;background:var(--red)}
+img{max-width:100%}button,a{font:inherit}a{color:inherit}
+p,.long-copy p,.member-copy p,.law-copy p,.base-record p,.caravan-record p,.closing p{text-align:justify;text-align-last:left;hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:normal}
+
+/* BOOT */
+.boot-screen{position:fixed;inset:0;z-index:12000;display:grid;place-items:center;background:#030304;transition:opacity .65s var(--ease),visibility .65s;animation:bootFailsafe .65s var(--ease) 3.25s forwards}
+.boot-screen.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
+.boot-grid{position:absolute;inset:0;opacity:.25;background-image:linear-gradient(rgba(212,16,52,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(212,16,52,.16) 1px,transparent 1px);background-size:44px 44px;transform:scale(1.18) rotateX(63deg) translateY(28%);transform-origin:center bottom}
+.boot-core{position:relative;width:min(560px,calc(100vw - 40px));padding:38px;border:1px solid rgba(212,16,52,.42);background:rgba(8,8,10,.86);box-shadow:0 0 80px rgba(212,16,52,.12),inset 0 0 40px rgba(212,16,52,.035);clip-path:polygon(24px 0,100% 0,100% calc(100% - 24px),calc(100% - 24px) 100%,0 100%,0 24px)}
+.boot-core span,.boot-core small{display:block;color:var(--red-hot);font:.66rem var(--font-mono);letter-spacing:.16em}
+.boot-core strong{display:block;margin:18px 0;color:#fff;font:600 clamp(3.2rem,8vw,5.7rem)/.78 var(--font-display);letter-spacing:.02em}
+.boot-progress{height:2px;margin:23px 0 15px;overflow:hidden;background:#23161a}
+.boot-progress i{display:block;width:100%;height:100%;background:var(--red-hot);box-shadow:0 0 18px var(--red);transform-origin:left;animation:loadLine 2s var(--ease) both}
+
+/* RAIL */
+.site-rail{position:fixed;inset:0 auto 0 0;z-index:500;width:var(--rail);min-height:100dvh;display:flex;flex-direction:column;padding:32px 25px 24px;overflow:hidden;border-right:1px solid rgba(212,16,52,.35);background:linear-gradient(180deg,rgba(20,0,6,.18),transparent 36%),rgba(5,5,7,.985);box-shadow:25px 0 80px rgba(0,0,0,.52)}
+.rail-noise{position:absolute;inset:0;opacity:.08;pointer-events:none;background-image:repeating-linear-gradient(90deg,transparent 0 19px,rgba(255,255,255,.06) 20px),repeating-linear-gradient(0deg,transparent 0 7px,rgba(212,16,52,.08) 8px)}
+.brand-lockup{position:relative;z-index:2;display:block;text-decoration:none}
+.brand-lockup img{width:100%;max-height:114px;object-fit:contain;object-position:left center;filter:grayscale(1) contrast(1.25) brightness(1.18) drop-shadow(0 0 12px rgba(212,16,52,.16));transition:.35s var(--ease)}
+.brand-lockup:hover img{filter:grayscale(.25) saturate(1.5) contrast(1.2) drop-shadow(0 0 18px rgba(212,16,52,.55));transform:translateX(4px)}
+.brand-lockup span{display:block;margin-top:10px;color:#72676a;font:.59rem var(--font-mono);letter-spacing:.16em}
+.holo-spine{position:relative;height:73px;margin:17px 0 9px 22px;border-left:1px solid rgba(212,16,52,.48)}
+.holo-spine::before,.holo-spine::after{content:"";position:absolute;left:-1px;width:68px;height:1px;background:linear-gradient(90deg,var(--red),transparent)}
+.holo-spine::before{top:14px}.holo-spine::after{bottom:13px}
+.holo-spine i{position:absolute;left:-4px;width:7px;height:7px;border:1px solid var(--red);background:var(--bg);box-shadow:0 0 12px rgba(212,16,52,.65)}
+.holo-spine i:nth-child(1){top:10px}.holo-spine i:nth-child(2){top:33px}.holo-spine i:nth-child(3){bottom:9px}
+.site-nav{position:relative;z-index:2;display:grid;gap:7px}
+.site-nav a{position:relative;min-height:54px;display:grid;grid-template-columns:38px 1fr;align-items:center;padding:8px 14px;overflow:hidden;text-decoration:none;border:1px solid transparent;color:#8d8184;transition:.28s var(--ease);clip-path:polygon(0 0,calc(100% - 13px) 0,100% 13px,100% 100%,0 100%)}
+.site-nav a::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(212,16,52,.17),transparent 70%);opacity:0;transition:.28s}
+.site-nav a span,.site-nav a b{position:relative;z-index:2}.site-nav a span{color:#5e5356;font:.57rem var(--font-mono)}.site-nav a b{font:500 1.15rem var(--font-display);letter-spacing:.08em;text-transform:uppercase}
+.site-nav a:hover,.site-nav a.active{color:#fff;border-color:rgba(212,16,52,.38);transform:translateX(5px)}.site-nav a:hover::before,.site-nav a.active::before{opacity:1}.site-nav a.active{box-shadow:inset 3px 0 0 var(--red)}
+.rail-terminal{position:relative;z-index:2;margin-top:auto;padding:16px;border:1px solid rgba(212,16,52,.2);background:rgba(255,255,255,.018);font-family:var(--font-mono)}
+.rail-terminal div{display:flex;justify-content:space-between;gap:14px;padding:5px 0;border-bottom:1px solid rgba(255,255,255,.04);font-size:.56rem;letter-spacing:.08em}.rail-terminal span{color:#574d50}.rail-terminal b{color:#a89da0}.rail-terminal .online{color:var(--red-hot)}
+.rail-terminal p{margin-top:13px;color:#6c6063;font-size:.52rem;letter-spacing:.09em}.rail-terminal p i{display:inline-block;width:5px;height:5px;margin-right:7px;border-radius:50%;background:var(--red-hot);box-shadow:0 0 10px var(--red);animation:pulse 1.5s infinite}
+.mobile-menu-toggle,.rail-scrim{display:none}
+
+/* INNER NAV */
+.page-shell{position:relative;margin-left:var(--rail);min-height:100vh}
+.chapter-nav{position:sticky;top:0;z-index:340;height:64px;display:grid;grid-template-columns:repeat(6,1fr);border-bottom:1px solid rgba(212,16,52,.27);background:rgba(5,5,7,.92);backdrop-filter:blur(14px)}
+.chapter-nav a{position:relative;display:flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;color:#6f6467;border-right:1px solid rgba(255,255,255,.045);font:500 .72rem var(--font-display);letter-spacing:.08em;text-transform:uppercase;transition:.28s}
+.chapter-nav a span{font:.48rem var(--font-mono);color:#554a4d}.chapter-nav a::after{content:"";position:absolute;left:18%;right:18%;bottom:0;height:2px;background:var(--red);transform:scaleX(0);transition:.3s;box-shadow:0 0 10px var(--red)}
+.chapter-nav a:hover,.chapter-nav a.active{color:#fff;background:rgba(212,16,52,.055)}.chapter-nav a.active::after{transform:scaleX(1)}
+
+/* GLOBAL */
+.hero,.chapter{position:relative;scroll-margin-top:64px}
+.eyebrow,.section-code,.law-card>span,.caravan-record>span,.base-record>span,.closing>span{color:var(--red-hot);font:.65rem var(--font-mono);letter-spacing:.14em;text-transform:uppercase}
+.eyebrow{display:flex;align-items:center;gap:12px}.eyebrow i{width:40px;height:1px;background:var(--red);box-shadow:0 0 9px var(--red)}
+.long-copy p{color:#aea3a6;font-size:1.035rem;margin-bottom:1.25em}.long-copy p:last-child{margin-bottom:0;color:#d4cbcd}
+.section-heading{display:grid;grid-template-columns:minmax(0,1fr) minmax(380px,.76fr);align-items:end;gap:clamp(45px,8vw,115px);margin-bottom:64px}
+.section-heading h2,.chapter-copy h2,.closing h2{margin-top:14px;font:600 clamp(4.2rem,7vw,7.5rem)/.78 var(--font-display);text-transform:uppercase;letter-spacing:-.015em}
+
+/* ANALOG IMAGES */
+.analog-image{position:relative;overflow:hidden;background:#08080a}
+.analog-image img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) sepia(.42) saturate(2.8) hue-rotate(304deg) contrast(1.3) brightness(.72);transform:scale(1.02);transition:transform .8s var(--ease),filter .7s}
+.analog-image::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(115deg,rgba(255,0,48,.34),transparent 44%,rgba(60,0,12,.3)),radial-gradient(circle at 55% 40%,transparent 10%,rgba(25,0,6,.54) 94%);mix-blend-mode:color;animation:analogColorPulse 7.6s steps(2,end) infinite}
+.analog-image::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;opacity:.5;background:repeating-linear-gradient(180deg,rgba(255,255,255,.045) 0,rgba(255,255,255,.045) 1px,transparent 2px,transparent 5px),linear-gradient(90deg,transparent 0 48%,rgba(255,42,79,.12) 49%,transparent 50%);animation:imageSignal 5s steps(2,end) infinite,scanlineDrift 9s linear infinite}
+.analog-image:hover img{transform:scale(1.075);filter:grayscale(.55) sepia(.32) saturate(3.05) hue-rotate(304deg) contrast(1.36) brightness(.82)}
+
+/* HERO */
+.hero{min-height:900px;display:grid;grid-template-columns:minmax(0,.95fr) minmax(520px,1.05fr);align-items:center;gap:clamp(45px,7vw,110px);padding:95px clamp(28px,5.7vw,100px) 130px;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(circle at 76% 43%,rgba(164,0,31,.15),transparent 29%),linear-gradient(180deg,#08080a,#050506 86%)}
+.hero-grid{position:absolute;inset:0;opacity:.16;background-image:linear-gradient(rgba(212,16,52,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(212,16,52,.13) 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(90deg,#000,transparent 92%)}
+.hero-copy,.hero-image{position:relative;z-index:3}
+.hero h1{margin:24px 0 10px;color:#fff;font:600 clamp(6.7rem,11vw,12rem)/.69 var(--font-display);letter-spacing:-.025em;text-transform:uppercase;text-shadow:6px 6px 0 rgba(87,0,17,.75),.8px 0 rgba(255,42,79,.5),-.8px 0 rgba(81,166,255,.13)}
+.hero h1 span{display:block;color:#807578;font-size:.31em;line-height:1;letter-spacing:.23em}
+.hero-subtitle{max-width:760px;margin:26px 0;color:var(--red-hot);font:500 clamp(1.08rem,1.7vw,1.45rem) var(--font-display);letter-spacing:.08em}
+.hero .long-copy{max-width:820px;padding-left:24px;border-left:2px solid var(--red)}
+.hero-image{
+  width:100%;
+  min-height:0;
+  aspect-ratio:16/9;
+  align-self:center;
+  border:1px solid rgba(212,16,52,.38);
+  box-shadow:0 50px 120px rgba(0,0,0,.56),0 0 55px rgba(212,16,52,.09);
+  clip-path:polygon(0 0,calc(100% - 34px) 0,100% 34px,100% 100%,34px 100%,0 calc(100% - 34px))
+}
+.hero-image figcaption,.base-map figcaption{position:absolute;z-index:5;left:18px;right:18px;bottom:18px;display:flex;justify-content:space-between;gap:20px;padding:13px 15px;border:1px solid rgba(255,42,79,.38);background:rgba(5,5,6,.74);backdrop-filter:blur(5px);font:.55rem var(--font-mono);letter-spacing:.11em}.hero-image figcaption span,.base-map figcaption span{color:var(--red-hot)}.hero-image figcaption b,.base-map figcaption b{color:#a99da0}
+.hero-stats{position:absolute;z-index:4;left:clamp(28px,5.7vw,100px);right:clamp(28px,5.7vw,100px);bottom:28px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(212,16,52,.2)}
+.hero-stats div{min-height:54px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 15px;border-right:1px solid rgba(212,16,52,.13);font:.52rem var(--font-mono);letter-spacing:.1em}.hero-stats span{color:#5c5154}.hero-stats b{color:#9f9396}
+
+/* TOURNAMENT */
+.split-section{min-height:820px;display:grid;grid-template-columns:minmax(520px,1.05fr) minmax(0,.95fr);align-items:center;gap:clamp(48px,7vw,110px);padding:clamp(95px,11vw,160px) clamp(28px,5.7vw,100px);border-bottom:1px solid var(--line);background:var(--bg-soft)}
+.chapter-image{
+  width:100%;
+  min-height:0;
+  aspect-ratio:16/9;
+  align-self:center;
+  border:1px solid rgba(212,16,52,.34);
+  clip-path:polygon(24px 0,100% 0,100% calc(100% - 24px),calc(100% - 24px) 100%,0 100%,0 24px)
+}
+.image-code{position:absolute;z-index:5;left:18px;right:18px;bottom:18px;display:flex;justify-content:space-between;gap:20px;padding:13px 15px;border:1px solid rgba(255,42,79,.36);background:rgba(5,5,6,.74);font:.54rem var(--font-mono);letter-spacing:.1em}.image-code span{color:var(--red-hot)}.image-code b{color:#9f9396}
+.chapter-copy .long-copy{margin-top:28px}.tournament-meter{display:grid;grid-template-columns:auto 1fr auto 1fr auto 1fr auto;align-items:center;gap:10px;margin-top:38px;padding:17px;border:1px solid rgba(212,16,52,.22);background:rgba(255,255,255,.018)}.tournament-meter div{text-align:center}.tournament-meter span,.tournament-meter b{display:block}.tournament-meter span{color:var(--red-hot);font:1rem var(--font-display)}.tournament-meter b{color:#8e8285;font:.5rem var(--font-mono);letter-spacing:.1em}.tournament-meter i{height:1px;background:linear-gradient(90deg,var(--red),transparent)}
+
+/* CARAVANS */
+.caravans-section{padding:clamp(95px,11vw,160px) clamp(28px,5.7vw,100px);border-bottom:1px solid var(--line);background:#050506}
+.caravan-banner{min-height:520px;margin-bottom:70px;border:1px solid rgba(212,16,52,.34);clip-path:polygon(24px 0,100% 0,100% calc(100% - 24px),calc(100% - 24px) 100%,0 100%,0 24px)}.caravan-banner figcaption{position:absolute;z-index:5;left:18px;right:18px;bottom:18px;display:flex;justify-content:space-between;gap:20px;padding:13px 15px;border:1px solid rgba(255,42,79,.36);background:rgba(5,5,6,.74);font:.54rem var(--font-mono);letter-spacing:.1em}.caravan-banner figcaption span{color:var(--red-hot)}.caravan-banner figcaption b{color:#9f9396}
+.caravan-console{display:grid;grid-template-columns:minmax(440px,.82fr) minmax(0,1fr);align-items:center;gap:clamp(55px,8vw,120px)}
+.caravan-wheel{position:relative;width:min(650px,100%);aspect-ratio:1;margin:auto;display:grid;place-items:center}
+.wheel-core{position:relative;z-index:4;width:26%;aspect-ratio:1;display:grid;place-items:center;align-content:center;border:1px solid var(--red);border-radius:50%;background:#09090b;box-shadow:0 0 65px rgba(212,16,52,.16),inset 0 0 35px rgba(212,16,52,.08)}.wheel-core strong{font:600 5rem/.7 var(--font-display)}.wheel-core span{color:var(--red-hot);font:.52rem var(--font-mono);letter-spacing:.14em}
+.wheel-ring{position:absolute;inset:10%;border:1px solid rgba(212,16,52,.24);border-radius:50%;animation:spin 28s linear infinite}.ring-b{inset:22%;border-style:dashed;animation-direction:reverse;animation-duration:18s}
+.caravan-node{--angle:calc(var(--i) * 30deg);position:absolute;z-index:6;left:50%;top:50%;width:132px;min-height:56px;padding:8px;border:1px solid rgba(255,255,255,.09);color:#8f8386;background:#0b0b0e;cursor:pointer;transform:rotate(var(--angle)) translateX(240px) rotate(calc(var(--angle) * -1)) translate(-50%,-50%);transition:.3s var(--ease);clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}.caravan-node span,.caravan-node b{display:block}.caravan-node span{color:var(--red-hot);font:.48rem var(--font-mono);letter-spacing:.1em}.caravan-node b{font:500 .8rem var(--font-display);text-transform:uppercase;line-height:1.05}
+.caravan-node:hover,.caravan-node.active{z-index:10;color:#fff;border-color:rgba(255,42,79,.6);background:rgba(45,3,12,.96);box-shadow:0 0 28px rgba(212,16,52,.18);transform:rotate(var(--angle)) translateX(248px) rotate(calc(var(--angle) * -1)) translate(-50%,-50%) scale(1.07)}
+.caravan-record{position:relative;min-height:480px;padding:clamp(30px,4vw,55px);border:1px solid rgba(212,16,52,.26);background:linear-gradient(145deg,rgba(212,16,52,.07),transparent 48%),var(--panel);clip-path:polygon(0 0,calc(100% - 24px) 0,100% 24px,100% 100%,24px 100%,0 calc(100% - 24px))}
+.caravan-record::before{content:"";position:absolute;top:18px;right:18px;width:70px;height:70px;border-top:1px solid var(--red);border-right:1px solid var(--red);opacity:.42}
+.caravan-record h3{margin:20px 0 4px;font:600 clamp(4rem,7vw,7rem)/.75 var(--font-display);text-transform:uppercase}.caravan-record>b{display:block;margin-bottom:28px;color:#9b8f92;font:.58rem var(--font-mono);letter-spacing:.12em}.caravan-record p{color:#c3b8bb;font-size:1.08rem}.record-footer{position:absolute;left:40px;right:40px;bottom:30px;display:flex;align-items:center;gap:14px;color:#655a5d;font:.5rem var(--font-mono);letter-spacing:.1em}.record-footer i{flex:1;height:1px;background:linear-gradient(90deg,var(--red),transparent)}
+
+/* LAWS */
+.laws-section{padding:clamp(95px,11vw,160px) clamp(28px,5.7vw,100px);border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(212,16,52,.025),transparent 22%),var(--bg-soft)}
+.law-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.law-card{position:relative;min-height:450px;padding:34px;overflow:hidden;border:1px solid rgba(255,255,255,.075);background:linear-gradient(145deg,rgba(255,255,255,.025),transparent 48%),var(--panel);cursor:pointer;transition:.35s var(--ease);clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%)}
+.law-card:hover,.law-card:focus-visible{transform:translateY(-7px);border-color:rgba(212,16,52,.4);box-shadow:0 24px 60px rgba(0,0,0,.34)}
+.law-number{position:absolute;right:25px;top:22px;color:rgba(255,42,79,.13);font:600 7rem/.7 var(--font-display)}.law-card h3{position:relative;z-index:2;max-width:78%;margin:15px 0 28px;font:600 3.2rem/.82 var(--font-display);text-transform:uppercase}
+.law-copy{position:relative;z-index:2;transition:opacity .35s,transform .35s}.law-copy small{display:block;margin-bottom:10px;color:#6f6467;font:.52rem var(--font-mono);letter-spacing:.12em}.law-copy p{color:#a99da0;font-size:1rem}
+.law-truth{position:absolute;left:34px;right:34px;top:154px;opacity:0;transform:translateY(18px)}.law-card.revealed .law-official{opacity:0;transform:translateY(-18px)}.law-card.revealed .law-truth{opacity:1;transform:none}.law-card.revealed{background:linear-gradient(145deg,rgba(212,16,52,.13),transparent 50%),#0d0c10}
+.law-card button{position:absolute;z-index:4;left:34px;right:34px;bottom:28px;min-height:46px;display:flex;align-items:center;justify-content:space-between;padding:0 15px;border:1px solid rgba(212,16,52,.35);color:#a99da0;background:rgba(212,16,52,.04);cursor:pointer;text-transform:uppercase;font:.58rem var(--font-mono);letter-spacing:.1em}.law-card.revealed button{color:#fff;background:rgba(212,16,52,.12)}
+
+/* BASE */
+.base-section{padding:clamp(95px,11vw,160px) clamp(28px,5.7vw,100px);border-bottom:1px solid var(--line);background:#050506}
+.base-console{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(360px,.72fr);gap:clamp(42px,7vw,95px);align-items:stretch}
+.base-map{min-height:720px;border:1px solid rgba(212,16,52,.35);clip-path:polygon(24px 0,100% 0,100% calc(100% - 24px),calc(100% - 24px) 100%,0 100%,0 24px)}
+.base-hotspot{position:absolute;z-index:6;left:var(--x);top:var(--y);width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--red);border-radius:50%;color:#fff;background:rgba(8,8,10,.88);box-shadow:0 0 0 0 rgba(212,16,52,.35),0 0 18px rgba(212,16,52,.35);cursor:pointer;transform:translate(-50%,-50%);transition:.3s}
+.base-hotspot::after{content:"";position:absolute;inset:-10px;border:1px solid rgba(212,16,52,.28);border-radius:50%;animation:hotspotPulse 2.2s ease-out infinite}.base-hotspot span{font:.62rem var(--font-mono)}.base-hotspot:hover,.base-hotspot.active{background:var(--red);transform:translate(-50%,-50%) scale(1.15);box-shadow:0 0 30px rgba(255,42,79,.55)}
+.base-record{position:relative;padding:clamp(30px,4vw,52px);border:1px solid rgba(212,16,52,.25);background:linear-gradient(145deg,rgba(212,16,52,.075),transparent 48%),var(--panel);clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,22px 100%,0 calc(100% - 22px))}
+.base-record h3{margin:18px 0 27px;font:600 clamp(3.6rem,5vw,5.8rem)/.78 var(--font-display);text-transform:uppercase}.base-record p{color:#c1b6b9;font-size:1.06rem}
+.base-system{position:absolute;left:35px;right:35px;bottom:32px;display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid rgba(212,16,52,.2)}.base-system div{display:flex;justify-content:space-between;gap:10px;padding:10px;border-right:1px solid rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.04);font:.48rem var(--font-mono);letter-spacing:.08em}.base-system span{color:#5d5255}.base-system b{color:#9c9093}
+
+/* MEMBERS */
+.members-section{padding:clamp(95px,11vw,160px) clamp(28px,5.7vw,100px);border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(212,16,52,.025),transparent 20%),var(--bg-soft)}
+.member-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.member-card{position:relative;min-height:330px;display:grid;grid-template-columns:120px 1fr;gap:28px;align-items:center;padding:34px;overflow:hidden;border:1px solid rgba(255,255,255,.075);background:linear-gradient(145deg,rgba(255,255,255,.025),transparent 45%),var(--panel);transition:.35s var(--ease);clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%)}
+.member-card:hover,.member-card:focus-visible{transform:translateY(-7px);border-color:rgba(212,16,52,.4);background:linear-gradient(145deg,rgba(212,16,52,.1),transparent 48%),#0e0d11;box-shadow:0 25px 65px rgba(0,0,0,.34)}
+.member-sigil{width:106px;aspect-ratio:1;display:grid;place-items:center;border:1px solid rgba(212,16,52,.48);border-radius:50%;color:#fff;background:rgba(212,16,52,.055);box-shadow:inset 0 0 30px rgba(212,16,52,.06),0 0 28px rgba(212,16,52,.08);font:600 3.4rem/.8 var(--font-display)}
+.member-copy{position:relative;z-index:2}.member-copy span{color:var(--red-hot);font:.53rem var(--font-mono);letter-spacing:.11em;text-transform:uppercase}.member-copy h3{margin:10px 0 15px;font:600 3rem/.8 var(--font-display);text-transform:uppercase}.member-copy p{color:#a99da0;font-size:.97rem}.member-line{position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,var(--red),transparent);transform:scaleX(.22);transform-origin:left;transition:.4s}.member-card:hover .member-line{transform:scaleX(1)}
+
+/* CLOSING */
+.closing{position:relative;min-height:660px;display:grid;place-items:center;text-align:center;overflow:hidden;padding:clamp(95px,11vw,160px) clamp(28px,7vw,130px);background:radial-gradient(circle at center,rgba(145,0,27,.18),transparent 48%),#050506}
+.closing>*:not(.closing-signal){position:relative;z-index:3}.closing h2{max-width:1050px;margin:22px auto 28px}.closing p{max-width:850px;color:#a99da0;font-size:1.08rem;text-align:center;text-align-last:center}.closing a{min-height:56px;display:inline-flex;align-items:center;gap:40px;margin-top:34px;padding:0 20px 0 23px;text-decoration:none;color:#fff;border:1px solid var(--red);background:rgba(212,16,52,.09);text-transform:uppercase;font:500 .76rem var(--font-display);letter-spacing:.1em;transition:.3s}.closing a:hover{transform:translateY(-4px);background:rgba(212,16,52,.19)}
+.closing-signal{position:absolute;width:min(720px,90vw);aspect-ratio:1}.closing-signal i{position:absolute;inset:0;border:1px solid rgba(212,16,52,.2);border-radius:50%;animation:spin 20s linear infinite}.closing-signal i:nth-child(2){inset:16%;border-style:dashed;animation-direction:reverse;animation-duration:13s}.closing-signal i:nth-child(3){inset:32%;box-shadow:0 0 80px rgba(212,16,52,.12);animation-duration:8s}
+.site-footer{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:25px;padding:20px clamp(25px,5vw,70px);border-top:1px solid rgba(212,16,52,.28);background:#050506;color:#5e5457;font:.58rem var(--font-mono);letter-spacing:.11em}.site-footer a{color:#94888b;text-decoration:none}.site-footer a:hover{color:#fff}
+.noscript{position:fixed;inset:auto 20px 20px calc(var(--rail) + 20px);z-index:10000;padding:15px;border:1px solid var(--red);background:#300812}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .85s var(--ease),transform .85s var(--ease)}.reveal.is-visible{opacity:1;transform:none}
+
+/* ANIMATIONS */
+@keyframes bootFailsafe{to{opacity:0;visibility:hidden;pointer-events:none}}@keyframes loadLine{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes pulse{50%{opacity:.35}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes imageSignal{0%,92%,100%{transform:translateX(0);opacity:.48}94%{transform:translateX(3px);opacity:.72}96%{transform:translateX(-2px);opacity:.35}}@keyframes analogColorPulse{0%,91%,100%{opacity:1;filter:saturate(1)}92%{opacity:.82;filter:saturate(1.45) hue-rotate(-4deg)}94%{opacity:1;filter:saturate(.82) hue-rotate(3deg)}}@keyframes scanlineDrift{from{background-position:0 0,0 0}to{background-position:0 80px,18px 0}}@keyframes hotspotPulse{0%{transform:scale(.8);opacity:.8}100%{transform:scale(1.6);opacity:0}}@keyframes axialTextSignal{0%,93%,100%{text-shadow:var(--analog-shadow)}94%{text-shadow:1px 0 rgba(255,35,79,.44),-1px 0 rgba(84,174,255,.18)}95%{text-shadow:none}96%{text-shadow:var(--analog-shadow)}}
+
+/* RESPONSIVE */
+@media(max-width:1260px){
+  .caravan-console{grid-template-columns:1fr}.caravan-record{min-height:420px}.caravan-wheel{max-width:610px}
+  .base-console{grid-template-columns:1fr}.base-record{min-height:470px}
+}
+@media(max-width:1060px){
+  :root{--rail:250px}.site-rail{padding-left:18px;padding-right:18px}
+  .hero{grid-template-columns:1fr .72fr}.hero h1{font-size:clamp(6rem,12vw,9rem)}.hero-image{min-height:0;aspect-ratio:16/9}.hero-stats{display:none}
+  .section-heading{grid-template-columns:1fr;gap:24px}.split-section{grid-template-columns:1fr}.chapter-image{min-height:0;aspect-ratio:16/9}.chapter-image{order:2}
+  .law-grid,.member-grid{grid-template-columns:1fr}
+}
+@media(max-width:860px){
+  :root{--rail:286px}.page-shell{margin-left:0}.site-rail{transform:translateX(-105%);transition:transform .42s var(--ease);box-shadow:35px 0 90px rgba(0,0,0,.82)}body.menu-open .site-rail{transform:none}
+  .rail-scrim{display:block;position:fixed;inset:0;z-index:490;opacity:0;visibility:hidden;background:rgba(0,0,0,.72);transition:.35s}body.menu-open .rail-scrim{opacity:1;visibility:visible}
+  .mobile-menu-toggle{position:fixed;z-index:700;top:14px;right:14px;width:62px;height:51px;display:flex;flex-direction:column;gap:5px;padding:10px 11px;border:1px solid rgba(212,16,52,.5);color:#fff;background:rgba(7,7,9,.9);backdrop-filter:blur(10px);cursor:pointer}.mobile-menu-toggle span{width:22px;height:1px;background:#fff}.mobile-menu-toggle b{position:absolute;right:7px;bottom:5px;color:#75696c;font:.42rem var(--font-mono)}
+  .chapter-nav{grid-template-columns:repeat(3,1fr);height:auto;min-height:64px}.chapter-nav a{min-height:50px}
+  .hero{min-height:auto;grid-template-columns:1fr;padding-top:110px}
+  .hero-image{min-height:0;aspect-ratio:16/9}
+  .split-section{grid-template-columns:1fr}
+  .chapter-image{min-height:0;aspect-ratio:16/9;order:2}
+  .caravan-banner{min-height:460px}.caravan-wheel{transform:scale(.88);margin-block:-35px}
+}
+@media(max-width:640px){
+  .hero,.split-section,.caravans-section,.laws-section,.base-section,.members-section{padding-left:18px;padding-right:18px}.hero{padding-bottom:80px}.hero h1{font-size:clamp(5.1rem,26vw,8rem)}.hero .long-copy{padding-left:17px}.hero-image,.chapter-image{min-height:0;aspect-ratio:16/9}
+  .section-heading h2,.chapter-copy h2,.closing h2{font-size:3.7rem}
+  .tournament-meter{grid-template-columns:repeat(4,1fr)}.tournament-meter i{display:none}
+  .caravan-banner{min-height:390px;margin-bottom:35px}.caravan-wheel{width:610px;max-width:none;left:50%;transform:translateX(-50%) scale(.57);margin-block:-125px}.caravan-record{min-height:560px;padding:29px 24px}.record-footer{left:24px;right:24px}
+  .law-card{min-height:520px;padding:28px 23px}.law-truth{left:23px;right:23px;top:150px}.law-card button{left:23px;right:23px}.law-card h3{font-size:2.8rem}
+  .base-map{min-height:480px}.base-record{min-height:610px;padding:28px 23px}.base-system{left:23px;right:23px;grid-template-columns:1fr}
+  .member-card{grid-template-columns:1fr;min-height:430px;padding:28px 23px}.member-sigil{width:88px}.member-copy h3{font-size:2.8rem}
+  .closing{padding-left:18px;padding-right:18px}.site-footer{flex-direction:column;text-align:center}.site-footer span:last-child{display:none}.noscript{left:20px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.001ms!important}.boot-screen{display:none}.reveal{opacity:1;transform:none}
+}
+
+
+/* =========================================================
+   TÓPICOS 01 E 02 COMO BACKGROUNDS CINEMATOGRÁFICOS
+========================================================= */
+
+.topic-background {
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.topic-background::before,
+.topic-background::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.topic-background::before {
+  z-index: 0;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  filter:
+    grayscale(1)
+    sepia(.42)
+    saturate(2.85)
+    hue-rotate(304deg)
+    contrast(1.34)
+    brightness(.58);
+  transform: scale(1.035);
+  animation: topicBackgroundBreath 18s ease-in-out infinite alternate;
+}
+
+.topic-background::after {
+  z-index: 1;
+  opacity: .9;
+  background:
+    repeating-linear-gradient(
+      180deg,
+      rgba(255,255,255,.035) 0,
+      rgba(255,255,255,.035) 1px,
+      transparent 2px,
+      transparent 6px
+    ),
+    linear-gradient(90deg, rgba(5,5,6,.97) 0%, rgba(5,5,6,.83) 42%, rgba(5,5,6,.28) 72%, rgba(5,5,6,.62) 100%),
+    linear-gradient(115deg, rgba(255,0,48,.22), transparent 48%, rgba(60,0,12,.35));
+  mix-blend-mode: normal;
+  animation: topicAnalogSignal 7s steps(2,end) infinite;
+}
+
+.topic-background > * {
+  position: relative;
+  z-index: 3;
+}
+
+.topic-background-fornalha {
+  min-height: 980px;
+  display: flex;
+  align-items: center;
+  padding-right: clamp(28px, 8vw, 150px);
+  background: #050506;
+}
+
+.topic-background-fornalha::before {
+  background-image: url("https://i.imgur.com/CLANM3s.png");
+  background-position: center center;
+}
+
+.topic-background-fornalha .hero-grid {
+  z-index: 2;
+  opacity: .12;
+}
+
+.topic-background-fornalha .hero-copy {
+  width: min(880px, 66%);
+}
+
+.topic-reading-panel {
+  padding: clamp(28px, 4.4vw, 58px);
+  border: 1px solid rgba(212,16,52,.27);
+  background:
+    linear-gradient(135deg, rgba(212,16,52,.085), transparent 46%),
+    rgba(7,7,9,.78);
+  box-shadow:
+    0 36px 100px rgba(0,0,0,.48),
+    inset 0 0 44px rgba(212,16,52,.025);
+  backdrop-filter: blur(8px);
+  clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 22px 100%, 0 calc(100% - 22px));
+}
+
+.topic-background-fornalha .hero h1,
+.topic-background-fornalha h1 {
+  font-size: clamp(6.4rem, 10vw, 11rem);
+}
+
+.topic-background-hud {
+  position: absolute !important;
+  z-index: 4 !important;
+  right: clamp(28px, 5.7vw, 100px);
+  top: 102px;
+  width: min(390px, 32vw);
+  display: grid;
+  gap: 5px;
+  padding: 15px 17px;
+  border: 1px solid rgba(255,42,79,.4);
+  background: rgba(5,5,7,.66);
+  backdrop-filter: blur(7px);
+  font: .56rem var(--font-mono);
+  letter-spacing: .12em;
+}
+
+.topic-background-hud span {
+  color: var(--red-hot);
+}
+
+.topic-background-hud b {
+  color: #b3a7aa;
+}
+
+.topic-background-torneios {
+  min-height: 960px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-left: clamp(28px, 8vw, 150px);
+  background: #050506;
+}
+
+.topic-background-torneios::before {
+  background-image: url("https://i.imgur.com/DsmigAZ.png");
+  background-position: center center;
+}
+
+.topic-background-torneios::after {
+  background:
+    repeating-linear-gradient(
+      180deg,
+      rgba(255,255,255,.035) 0,
+      rgba(255,255,255,.035) 1px,
+      transparent 2px,
+      transparent 6px
+    ),
+    linear-gradient(270deg, rgba(5,5,6,.97) 0%, rgba(5,5,6,.86) 43%, rgba(5,5,6,.26) 73%, rgba(5,5,6,.58) 100%),
+    linear-gradient(245deg, rgba(255,0,48,.22), transparent 50%, rgba(60,0,12,.34));
+}
+
+.topic-background-torneios .chapter-copy {
+  width: min(900px, 67%);
+  margin-left: auto;
+}
+
+.tournament-hud {
+  left: clamp(28px, 5.7vw, 100px);
+  right: auto;
+  top: 98px;
+}
+
+/* IDEAL DAS CARAVANAS */
+
+.caravan-ideal {
+  position: relative;
+  z-index: 2;
+  margin: 0 0 25px;
+  padding: 14px 17px;
+  border-left: 2px solid var(--red);
+  background: rgba(212,16,52,.065);
+}
+
+.caravan-ideal span,
+.caravan-ideal strong {
+  display: block;
+}
+
+.caravan-ideal span {
+  color: #74696c;
+  font: .5rem var(--font-mono);
+  letter-spacing: .13em;
+}
+
+.caravan-ideal strong {
+  margin-top: 5px;
+  color: #fff;
+  font: 500 clamp(1.15rem, 1.8vw, 1.55rem)/1.05 var(--font-display);
+  letter-spacing: .055em;
+  text-transform: uppercase;
+}
+
+/* A roda foi ampliada para comportar nomes longos. */
+
+.caravan-wheel {
+  width: min(720px, 100%);
+}
+
+.caravan-node {
+  width: 156px;
+  min-height: 64px;
+  padding: 8px 9px;
+  transform:
+    rotate(var(--angle))
+    translateX(270px)
+    rotate(calc(var(--angle) * -1))
+    translate(-50%,-50%);
+}
+
+.caravan-node b {
+  max-width: 100%;
+  font-size: .7rem;
+  line-height: .98;
+  text-wrap: balance;
+  white-space: normal;
+}
+
+.caravan-node:hover,
+.caravan-node.active {
+  transform:
+    rotate(var(--angle))
+    translateX(278px)
+    rotate(calc(var(--angle) * -1))
+    translate(-50%,-50%)
+    scale(1.07);
+}
+
+@keyframes topicBackgroundBreath {
+  from { transform: scale(1.035); }
+  to { transform: scale(1.105); }
+}
+
+@keyframes topicAnalogSignal {
+  0%, 91%, 100% {
+    opacity: .9;
+    transform: translateX(0);
+  }
+  92% {
+    opacity: .74;
+    transform: translateX(3px);
+  }
+  94% {
+    opacity: .96;
+    transform: translateX(-2px);
+  }
+}
+
+@media (max-width: 1260px) {
+  .topic-background-fornalha .hero-copy,
+  .topic-background-torneios .chapter-copy {
+    width: min(860px, 78%);
+  }
+
+  .caravan-wheel {
+    width: min(720px, 100%);
+  }
+}
+
+@media (max-width: 860px) {
+  .topic-background-fornalha,
+  .topic-background-torneios {
+    min-height: auto;
+    display: block;
+    padding: 130px 20px 90px;
+  }
+
+  .topic-background-fornalha::after,
+  .topic-background-torneios::after {
+    background:
+      repeating-linear-gradient(
+        180deg,
+        rgba(255,255,255,.035) 0,
+        rgba(255,255,255,.035) 1px,
+        transparent 2px,
+        transparent 6px
+      ),
+      linear-gradient(180deg, rgba(5,5,6,.52), rgba(5,5,6,.92) 34%, rgba(5,5,6,.98) 100%),
+      rgba(70,0,13,.25);
+  }
+
+  .topic-background-fornalha .hero-copy,
+  .topic-background-torneios .chapter-copy {
+    width: 100%;
+    max-width: none;
+  }
+
+  .topic-background-hud {
+    position: relative !important;
+    inset: auto !important;
+    width: 100%;
+    margin: 0 0 18px;
+  }
+
+  .tournament-hud {
+    margin-bottom: 18px;
+  }
+
+  .caravan-wheel {
+    width: 720px;
+    max-width: none;
+    left: 50%;
+    transform: translateX(-50%) scale(.72);
+    margin-block: -75px;
+  }
+}
+
+@media (max-width: 640px) {
+  .topic-reading-panel {
+    padding: 27px 21px;
+  }
+
+  .topic-background-fornalha,
+  .topic-background-torneios {
+    padding-left: 17px;
+    padding-right: 17px;
+  }
+
+  .caravan-wheel {
+    transform: translateX(-50%) scale(.51);
+    margin-block: -150px;
+  }
+
+  .caravan-record {
+    min-height: 650px;
+  }
+
+  .caravan-ideal strong {
+    font-size: 1.25rem;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="boot-screen" id="bootScreen" aria-hidden="true">
+    <div class="boot-grid"></div>
+    <div class="boot-core">
+      <span>DEFENDERS PAD // CARTOGRAFIA NÃO AUTORIZADA</span>
+      <strong>RECONSTRUINDO<br>A FORNALHA</strong>
+      <div class="boot-progress"><i></i></div>
+      <small>SEIS ARQUIVOS DE CAMPO SINCRONIZADOS</small>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      function releaseBoot() {
+        var screen = document.getElementById('bootScreen');
+        if (!screen) return;
+        screen.classList.add('is-hidden');
+        window.setTimeout(function () {
+          if (screen && screen.parentNode) screen.parentNode.removeChild(screen);
+        }, 850);
+      }
+      window.__AXIAL_RELEASE_BOOT__ = releaseBoot;
+      window.setTimeout(releaseBoot, 3100);
+      window.addEventListener('load', function () {
+        window.setTimeout(releaseBoot, 1450);
+      }, { once: true });
+      window.addEventListener('error', function () {
+        window.setTimeout(releaseBoot, 250);
+      });
+    })();
+  </script>
+
+  <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button"
+    aria-controls="siteRail" aria-expanded="false">
+    <span></span><span></span><span></span><b>MENU</b>
+  </button>
+
+  <aside class="site-rail" id="siteRail">
+    <div class="rail-noise"></div>
+
+    <a class="brand-lockup"
+      href="https://universoaxial.tumblr.com/home"
+      target="_top"
+      aria-label="Terra Axial — página inicial">
+      <img
+        src="https://i.imgur.com/Rrok7Tf.png"
+        onerror="this.onerror=null;this.src='https://i.imgur.com/5UEkjjS.png'"
+        alt="Logo Terra Axial">
+      <span>ARQUIVO // AMBIENTAÇÃO</span>
+    </a>
+
+    <div class="holo-spine" aria-hidden="true"><i></i><i></i><i></i></div>
+
+    <nav class="site-nav" aria-label="Navegação principal">
+      <a href="https://universoaxial.tumblr.com/home" target="_top">
+        <span>01</span><b>Início</b>
+      </a>
+      <a href="https://universoaxial.tumblr.com/cronologia" target="_top">
+        <span>02</span><b>Cronologia</b>
+      </a>
+      <a href="https://universoaxial.tumblr.com/ambientacao" target="_top"
+        class="active" aria-current="page">
+        <span>03</span><b>Ambientação</b>
+      </a>
+      <a href="https://universoaxial.tumblr.com/pacotes" target="_top">
+        <span>04</span><b>Pacotes</b>
+      </a>
+      <a href="https://universoaxial.tumblr.com/legados" target="_top">
+        <span>05</span><b>Legados</b>
+      </a>
+      <a href="https://universoaxial.tumblr.com/extras" target="_top">
+        <span>06</span><b>Extras</b>
+      </a>
+    </nav>
+
+    <div class="rail-terminal">
+      <div><span>SETOR</span><b>FORNALHA</b></div>
+      <div><span>STATUS</span><b class="online">HOSTIL</b></div>
+      <div><span>CARAVANAS</span><b>12</b></div>
+      <p><i></i> MAPAS PARCIALMENTE CORROMPIDOS</p>
+    </div>
+  </aside>
+
+  <div class="rail-scrim" id="railScrim" aria-hidden="true"></div>
+
+  <main class="page-shell">
+    <nav class="chapter-nav" aria-label="Arquivos de ambientação">
+      <a href="#fornalha" class="active"><span>01</span><b>Fornalha</b></a>
+      <a href="#torneios"><span>02</span><b>Torneios</b></a>
+      <a href="#caravanas"><span>03</span><b>Caravanas</b></a>
+      <a href="#leis"><span>04</span><b>Leis</b></a>
+      <a href="#ninho"><span>05</span><b>Ninho</b></a>
+      <a href="#membros"><span>06</span><b>Membros</b></a>
+    </nav>
+
+    <section class="hero topic-background topic-background-fornalha" id="fornalha" data-chapter="fornalha">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-copy topic-reading-panel reveal">
+        <div class="eyebrow"><i></i> AMBIENTAÇÃO // ARQUIVO DE TERRITÓRIO</div>
+        <h1><span>A</span>FORNALHA</h1>
+        <p class="hero-subtitle">ARENA, CIDADE-ESTADO, PRISÃO E MÁQUINA DE PRODUZIR SOBREVIVENTES.</p>
+
+        <div class="long-copy">
+          <p>
+            A Fornalha começa onde os mapas da H.A.M.M.E.R. deixam de ser honestos. Nas telas de Thanópolis, ela aparece como uma zona industrial de recuperação, um território severo onde condenados trabalham para pagar a dívida de continuar vivos. Vista de perto, é outra coisa: um deserto vermelho atravessado por torres de vigilância, ferrovias que transportam minério e corpos, cidades de sucata construídas ao redor de poços envenenados e arenas cujo brilho pode ser visto muito antes de se ouvir o primeiro grito.
+          </p>
+          <p>
+            O céu nunca oferece abrigo. Tempestades secas arrastam vidro moído, cinzas e restos de máquinas pelos caminhos. Quando chove, a água chega negra, pesada de óleo e resíduos das fundições. Os drones alteram imagens, desviam viajantes e fazem comunidades inteiras desaparecerem dos registros exteriores. Para quem vive além das fronteiras, a Fornalha é uma mancha sem detalhes. Para quem nasceu nela, cada ponte, duto e pilha de metal possui o nome de alguém que morreu para mantê-los em pé.
+          </p>
+          <p>
+            A Regência a construiu para converter sobrevivência em competição. Tudo é medido: a quantidade de água que um corpo consome, a distância que pode caminhar, o peso que consegue carregar e o número de pessoas que aceita abandonar. Mas a Fornalha produz um erro que nenhum cálculo consegue eliminar. Pessoas obrigadas a depender umas das outras começam a inventar lealdades que não constam nos protocolos. É dessas lealdades que surgem as caravanas, os campeões e, por fim, os Jovens Defensores.
+          </p>
+        </div>
+      </div>
+
+      <div class="topic-background-hud reveal">
+        <span>VISUAL // SETOR FORNALHA</span>
+        <b>ENTRADA CONTROLADA // SAÍDA NÃO CONFIRMADA</b>
+      </div>
+
+<div class="hero-stats">
+        <div><span>FUNÇÃO</span><b>CONTENÇÃO E SELEÇÃO</b></div>
+        <div><span>CLIMA</span><b>VERMELHO // TÓXICO</b></div>
+        <div><span>AUTORIDADE</span><b>H.A.M.M.E.R. / FISK</b></div>
+        <div><span>RISCO</span><b>HEROÍSMO COLETIVO</b></div>
+      </div>
+    </section>
+
+    <section class="chapter split-section topic-background topic-background-torneios" id="torneios" data-chapter="torneios">
+
+      <div class="topic-background-hud tournament-hud reveal">
+        <span>ARQUIVO 02 // TORNEIOS</span>
+        <b>ESPETÁCULO AUTORIZADO // RESULTADO COMERCIAL</b>
+      </div>
+
+<article class="chapter-copy topic-reading-panel reveal">
+        <span class="section-code">ARQUIVO DE ESPETÁCULO // TORNEIOS</span>
+        <h2>Os Torneios dos Campeões</h2>
+        <div class="long-copy">
+          <p>
+            Os Torneios dos Campeões são o grande teatro da Fornalha. A H.A.M.M.E.R. diz que foram criados para reduzir guerras entre caravanas, permitindo que disputas por água, território e equipamento fossem resolvidas por representantes escolhidos. A promessa parece civilizada até a primeira luta. Comunidades inteiras depositam sua sobrevivência sobre um único corpo, enquanto as arquibancadas apostam quantos ossos ele perderá antes de cair.
+          </p>
+          <p>
+            As Rodadas de Prestígio são transmitidas para setores privilegiados de Thanópolis. Nelas, o sofrimento da Fornalha recebe iluminação limpa, narradores treinados e estatísticas que transformam desespero em entretenimento. Um campeão pode conquistar comida para mil pessoas, perdão para uma dívida ou passagem por uma rota fechada. Também pode perder tudo porque um patrocinador decidiu que o adversário oferecia uma história melhor.
+          </p>
+          <p>
+            Vencer não significa liberdade. Os melhores campeões desaparecem depois da celebração, retirados das arenas por equipes médicas que não respondem às caravanas. Alguns retornam alterados; outros passam a existir apenas em registros de continuidade, bancos genéticos ou rumores sobre âncoras usadas nos Eventos Brancos. A verdade que circula entre os veteranos é simples: a arena não escolhe quem sairá da Fornalha. Escolhe qual parte do vencedor ainda será útil ao regime.
+          </p>
+          <p>
+            Luke Cage tornou-se perigoso não porque venceu, mas porque se recusou a matar adversários derrotados. Cada vida poupada transformava a arena em prova de que as regras não eram inevitáveis. Quando crianças passaram a apostar não em quantas pessoas Luke destruiria, mas em quantas salvaria, Fisk compreendeu que o espetáculo estava produzindo um símbolo em vez de obediência.
+          </p>
+        </div>
+
+        <div class="tournament-meter" aria-label="Ciclo do torneio">
+          <div><span>01</span><b>SELEÇÃO</b></div>
+          <i></i>
+          <div><span>02</span><b>PRESTÍGIO</b></div>
+          <i></i>
+          <div><span>03</span><b>VITÓRIA</b></div>
+          <i></i>
+          <div><span>04</span><b>COLETA</b></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="chapter caravans-section" id="caravanas" data-chapter="caravanas">
+      <header class="section-heading reveal">
+        <div>
+          <span class="section-code">ARQUIVO DE MOBILIDADE // DOZE LICENÇAS</span>
+          <h2>As Doze Caravanas</h2>
+        </div>
+        <div class="long-copy">
+          <p>
+            A Fornalha reconhece doze caravanas permanentes, não porque doze seja um número sagrado, mas porque é a quantidade que a H.A.M.M.E.R. consegue vigiar, taxar e colocar umas contra as outras sem perder o controle das rotas. Cada licença funciona como bandeira, cidade móvel e sentença coletiva. Quando uma caravana cai, o código permanece disponível para ser herdado por outra comunidade, como se pessoas fossem apenas peças substituídas dentro do mesmo veículo.
+          </p>
+          <p>
+            Os Defensores abrem os portões para feridos; os Aniquiladores quebram bloqueios; os Conquistadores tomam estradas; a Irmandade esconde mutantes; e os Sinistros convertem fraquezas em contratos. Fugitivos recusam a herança dos próprios criadores, Campeões compram futuros com vitórias, Atlas preserva mapas que o regime apagou e os Novos Guerreiros fazem da visibilidade uma arma. Do outro lado, Carrascos, Mestres do Terror e Hydras Vermelhas prosperam porque a Fornalha também recompensa quem transforma medo em administração.
+          </p>
+          <p>
+            Nenhuma dessas comunidades é simples. Mesmo as mais nobres precisam escolher quem receberá água primeiro; mesmo as mais cruéis possuem crianças, mecânicos e pessoas que acreditam estar protegendo alguma coisa. Na Fornalha, o ideal de uma caravana é aquilo que ela escreve em sua bandeira. Seu verdadeiro caráter aparece quando seguir esse ideal começa a custar vidas.
+          </p>
+</div>
+      </header>
+
+      <figure class="caravan-banner analog-image reveal">
+        <img src="https://i.imgur.com/AX8aHNQ.png"
+          alt="As Doze Caravanas da Fornalha"
+          loading="lazy"
+          decoding="async"
+          referrerpolicy="no-referrer">
+        <figcaption><span>VISUAL // DOZE ROTAS</span><b>CIDADES QUE SE RECUSAM A PARAR</b></figcaption>
+      </figure>
+
+      <div class="caravan-console reveal">
+        <div class="caravan-wheel">
+          <div class="wheel-core">
+            <strong>12</strong>
+            <span>CARAVANAS</span>
+          </div>
+                    <button class="caravan-node active" type="button"
+        data-caravan="0" style="--i:0;" aria-pressed="true">
+            <span>C-01</span><b>Defensores</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="1" style="--i:1;" aria-pressed="false">
+            <span>C-02</span><b>Aniquiladores</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="2" style="--i:2;" aria-pressed="false">
+            <span>C-03</span><b>Conquistadores</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="3" style="--i:3;" aria-pressed="false">
+            <span>C-04</span><b>Irmandade</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="4" style="--i:4;" aria-pressed="false">
+            <span>C-05</span><b>Os Sinistros</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="5" style="--i:5;" aria-pressed="false">
+            <span>C-06</span><b>Fugitivos</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="6" style="--i:6;" aria-pressed="false">
+            <span>C-07</span><b>Campeões</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="7" style="--i:7;" aria-pressed="false">
+            <span>C-08</span><b>Atlas</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="8" style="--i:8;" aria-pressed="false">
+            <span>C-09</span><b>Carrascos</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="9" style="--i:9;" aria-pressed="false">
+            <span>C-10</span><b>Novos Guerreiros</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="10" style="--i:10;" aria-pressed="false">
+            <span>C-11</span><b>Mestres do Terror</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="11" style="--i:11;" aria-pressed="false">
+            <span>C-12</span><b>Hydras Vermelhas</b>
+          </button>
+          <i class="wheel-ring ring-a"></i>
+          <i class="wheel-ring ring-b"></i>
+        </div>
+
+        <article class="caravan-record" id="caravanRecord" aria-live="polite">
+          <span id="caravanCode">C-01 // REGISTRO ATIVO</span>
+          <h3 id="caravanName">Defensores</h3>
+          <b id="caravanStatus">ATIVA // ABRIGO E RESGATE</b>
+          <div class="caravan-ideal">
+            <span>IDEAL DECLARADO</span>
+            <strong id="caravanIdeal">NINGUÉM FICA PARA TRÁS</strong>
+          </div>
+          <p id="caravanText">Os Defensores transformaram uma caravana de veteranos em uma promessa de retorno. Sob Luke Cage, suas rotas eram escolhidas pela quantidade de pessoas que poderiam ser retiradas, não pela riqueza que seria recuperada. Depois de sua execução, o Ninho de Cinzas permanece como base fixa e coração móvel: os veículos saem, os batedores desaparecem entre as torres, mas os portões continuam abertos para quem ainda consegue chegar. Seu ideal parece simples até a água acabar, os feridos ocuparem todas as macas e alguém precisar decidir se salvar um desconhecido vale colocar toda a caravana em risco.</p>
+          <div class="record-footer"><i></i><span>SELECIONE OUTRO NÓ PARA CONSULTAR</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="chapter laws-section" id="leis" data-chapter="leis">
+      <header class="section-heading reveal">
+        <div>
+          <span class="section-code">ARQUIVO JURÍDICO // LEIS DA FORNALHA</span>
+          <h2>A ordem escrita e a verdade vivida.</h2>
+        </div>
+        <div class="long-copy">
+          <p>
+            As leis da Fornalha foram redigidas para transformar violência em procedimento. Nenhuma delas menciona fome, medo ou abandono. Falam de produtividade, patrimônio, retorno e estabilidade. É assim que a Regência prefere seus crimes: numerados, carimbados e repetidos até que pareçam parte natural do mundo.
+          </p>
+          <p>
+            Os sobreviventes conservam outra versão. Cada lei possui uma tradução transmitida entre caravanas, geralmente ensinada antes mesmo que uma criança aprenda a ler o texto oficial. Clique em cada protocolo para revelar aquilo que a placa não diz, mas todo habitante já precisou compreender.
+          </p>
+        </div>
+      </header>
+
+      <div class="law-grid">
+        <article class="law-card reveal" tabindex="0" data-law="0">
+      <div class="law-number">I</div>
+      <span>PROTOCOLO DA FORNALHA</span>
+      <h3>Lei da Contagem</h3>
+      <div class="law-copy law-official">
+        <small>TEXTO OFICIAL</small>
+        <p>Todo habitante, viajante, campeão ou recém-nascido deve possuir registro de espécie, capacidade, função e utilidade. A ausência de registro constitui recusa de cidadania e autoriza apreensão imediata para triagem.</p>
+      </div>
+      <div class="law-copy law-truth">
+        <small>TRADUÇÃO DOS SOBREVIVENTES</small>
+        <p>Na Fornalha, ser contado significa pertencer ao inventário de alguém. Quem não recebe número não recebe água, mas também não pode ser localizado com facilidade. Por isso as mães esperam três noites antes de nomear os filhos, e os batedores aprendem a apagar pegadas antes de aprender a ler.</p>
+      </div>
+      <button type="button"><span>Revelar significado real</span><i>↻</i></button>
+    </article>
+<article class="law-card reveal" tabindex="0" data-law="1">
+      <div class="law-number">II</div>
+      <span>PROTOCOLO DA FORNALHA</span>
+      <h3>Lei da Ração</h3>
+      <div class="law-copy law-official">
+        <small>TEXTO OFICIAL</small>
+        <p>Alimento, água, abrigo e medicação serão distribuídos segundo produtividade, risco assumido e contribuição para a estabilidade regional. Desperdício constitui sabotagem econômica.</p>
+      </div>
+      <div class="law-copy law-truth">
+        <small>TRADUÇÃO DOS SOBREVIVENTES</small>
+        <p>Fisk chama fome de cálculo porque a palavra crueldade não cabe em uma planilha. Cada caravana mantém dois livros: o que mostra aos fiscais e o que revela quem comeu menos para uma criança sobreviver. O segundo livro é sempre mais verdadeiro e quase sempre termina manchado de sangue.</p>
+      </div>
+      <button type="button"><span>Revelar significado real</span><i>↻</i></button>
+    </article>
+<article class="law-card reveal" tabindex="0" data-law="2">
+      <div class="law-number">III</div>
+      <span>PROTOCOLO DA FORNALHA</span>
+      <h3>Lei do Ferro</h3>
+      <div class="law-copy law-official">
+        <small>TEXTO OFICIAL</small>
+        <p>Toda máquina, arma, prótese ou estrutura recuperada no território pertence à autoridade que reconheceu sua descoberta. A posse não declarada caracteriza apropriação de patrimônio da Regência.</p>
+      </div>
+      <div class="law-copy law-truth">
+        <small>TRADUÇÃO DOS SOBREVIVENTES</small>
+        <p>Nada na Fornalha pertence a quem encontrou. Pertence a quem consegue defendê-lo até o amanhecer. Parafusos, filtros de água e baterias são guardados como joias; cadáveres de drones são despidos antes de esfriarem; e uma porta de metal vale mais que uma promessa quando chega a temporada das tempestades.</p>
+      </div>
+      <button type="button"><span>Revelar significado real</span><i>↻</i></button>
+    </article>
+<article class="law-card reveal" tabindex="0" data-law="3">
+      <div class="law-number">IV</div>
+      <span>PROTOCOLO DA FORNALHA</span>
+      <h3>Lei do Retorno</h3>
+      <div class="law-copy law-official">
+        <small>TEXTO OFICIAL</small>
+        <p>Toda caravana licenciada deverá retornar ao ponto de origem dentro da janela determinada. Atrasos não autorizados serão tratados como deserção, contaminação ou perda operacional.</p>
+      </div>
+      <div class="law-copy law-truth">
+        <small>TRADUÇÃO DOS SOBREVIVENTES</small>
+        <p>A lei não exige que todos retornem. Exige apenas que o número da caravana volte a aparecer no portão. Às vezes chegam nove pessoas carregando vinte e três corpos. Às vezes chega apenas o veículo, guiado por um piloto que não reconhece os próprios passageiros. Os fiscais registram presença e fecham o livro.</p>
+      </div>
+      <button type="button"><span>Revelar significado real</span><i>↻</i></button>
+    </article>
+<article class="law-card reveal" tabindex="0" data-law="4">
+      <div class="law-number">V</div>
+      <span>PROTOCOLO DA FORNALHA</span>
+      <h3>Lei do Campeão</h3>
+      <div class="law-copy law-official">
+        <small>TEXTO OFICIAL</small>
+        <p>Conflitos de território, dívida ou acesso poderão ser resolvidos nos Torneios dos Campeões. O resultado homologado pela arena substitui qualquer reivindicação anterior.</p>
+      </div>
+      <div class="law-copy law-truth">
+        <small>TRADUÇÃO DOS SOBREVIVENTES</small>
+        <p>A arena transforma injustiça em espetáculo e chama o vencedor de legítimo. Uma comunidade pode perder um poço porque seu campeão caiu, mesmo que o homem do outro lado tenha sido alimentado durante meses pela H.A.M.M.E.R. Quando o público grita, a fraude recebe o som de uma verdade.</p>
+      </div>
+      <button type="button"><span>Revelar significado real</span><i>↻</i></button>
+    </article>
+<article class="law-card reveal" tabindex="0" data-law="5">
+      <div class="law-number">VI</div>
+      <span>PROTOCOLO DA FORNALHA</span>
+      <h3>Lei da Coleta</h3>
+      <div class="law-copy law-official">
+        <small>TEXTO OFICIAL</small>
+        <p>Corpos sem reivindicação autorizada, ativos biologicamente viáveis e materiais de interesse científico deverão ser entregues aos coletores. A retenção constitui obstrução dos protocolos de continuidade.</p>
+      </div>
+      <div class="law-copy law-truth">
+        <small>TRADUÇÃO DOS SOBREVIVENTES</small>
+        <p>Na Fornalha, até os mortos podem ser confiscados. Famílias enterram dentes e pedaços de tecido para que alguma parte permaneça fora dos laboratórios. Luke Cage não recebeu túmulo porque a Regência considerou sua carne mais útil que o luto de quem ficou.</p>
+      </div>
+      <button type="button"><span>Revelar significado real</span><i>↻</i></button>
+    </article>
+<article class="law-card reveal" tabindex="0" data-law="6">
+      <div class="law-number">VII</div>
+      <span>PROTOCOLO DA FORNALHA</span>
+      <h3>Lei da Memória</h3>
+      <div class="law-copy law-official">
+        <small>TEXTO OFICIAL</small>
+        <p>Relatos incompatíveis com o arquivo reconhecido deverão ser entregues para correção, avaliação e tratamento. A repetição de versões não homologadas constitui contágio simbólico.</p>
+      </div>
+      <div class="law-copy law-truth">
+        <small>TRADUÇÃO DOS SOBREVIVENTES</small>
+        <p>Esta é a lei que todos violam em silêncio. Os velhos contam histórias perto de motores para que os microfones não compreendam. Crianças aprendem nomes proibidos como canções sem refrão. A Fornalha existe para produzir lembranças que sobrevivam às correções do mundo; por isso recordar é o crime que o regime mais teme.</p>
+      </div>
+      <button type="button"><span>Revelar significado real</span><i>↻</i></button>
+    </article>
+      </div>
+    </section>
+
+    <section class="chapter base-section" id="ninho" data-chapter="ninho">
+      <header class="section-heading reveal">
+        <div>
+          <span class="section-code">ARQUIVO DE RESISTÊNCIA // CARAVANA C-01</span>
+          <h2>O Ninho de Cinzas</h2>
+        </div>
+        <div class="long-copy">
+          <p>
+            A Base dos Defensores não foi construída para durar. Cresceu ao redor de contêineres queimados, plataformas de mineração abandonadas e veículos que deixaram de funcionar longe demais de qualquer oficina. Luke Cage transformou o amontoado em abrigo porque percebeu que a Fornalha já possuía fortalezas demais e lugares seguros de menos. Cada parede do Ninho foi erguida para proteger pessoas, não para impressionar inimigos.
+          </p>
+          <p>
+            Depois da morte de Luke, a base permanece como uma das Doze Caravanas mesmo quando não está em movimento. Seus veículos saem, suas equipes atravessam rotas e seus portões recebem quem retorna, mas o Ninho tornou-se o ponto para o qual todos tentam voltar. Isso o transforma em lar e fraqueza. A H.A.M.M.E.R. pode destruir um acampamento; destruir a ideia de retorno exige encontrar todas as pessoas que ainda sabem o caminho.
+          </p>
+        </div>
+      </header>
+
+      <div class="base-console reveal">
+        <figure class="base-map analog-image">
+          <img src="https://i.imgur.com/zNkST5J.png"
+            alt="Base dos Defensores, o Ninho de Cinzas"
+            loading="lazy"
+            decoding="async"
+            referrerpolicy="no-referrer">
+          <button class="base-hotspot active" type="button"
+        data-hotspot="0" style="--x:24%;--y:31%;"
+        aria-label="Pátio Central" aria-pressed="true">
+      <span>01</span>
+    </button>
+<button class="base-hotspot" type="button"
+        data-hotspot="1" style="--x:67%;--y:38%;"
+        aria-label="Enfermaria" aria-pressed="false">
+      <span>02</span>
+    </button>
+<button class="base-hotspot" type="button"
+        data-hotspot="2" style="--x:48%;--y:58%;"
+        aria-label="Corredor Oeste" aria-pressed="false">
+      <span>03</span>
+    </button>
+<button class="base-hotspot" type="button"
+        data-hotspot="3" style="--x:80%;--y:72%;"
+        aria-label="Túneis de Evacuação" aria-pressed="false">
+      <span>04</span>
+    </button>
+<button class="base-hotspot" type="button"
+        data-hotspot="4" style="--x:34%;--y:79%;"
+        aria-label="Oficina e Rádio" aria-pressed="false">
+      <span>05</span>
+    </button>
+          <figcaption><span>MAPA PARCIAL // NINHO DE CINZAS</span><b>CLIQUE NOS PONTOS</b></figcaption>
+        </figure>
+
+        <article class="base-record" id="baseRecord" aria-live="polite">
+          <span id="baseCode">01 // SETOR INTERNO</span>
+          <h3 id="baseTitle">Pátio Central</h3>
+          <p id="baseText">O coração público do Ninho. É onde caravanas descarregam feridos, onde a água é medida e onde decisões impossíveis precisam ser anunciadas diante de todos. Depois de Luke, o pátio deixa de ser apenas área de recepção e se torna o lugar onde Kamala aprende que abrir os portões também significa aceitar os mortos que chegam com os vivos.</p>
+          <div class="base-system">
+            <div><span>ABRIGO</span><b>OPERACIONAL</b></div>
+            <div><span>ÁGUA</span><b>RACIONADA</b></div>
+            <div><span>RÁDIO</span><b>CLANDESTINO</b></div>
+            <div><span>PORTÕES</span><b>ABERTOS</b></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="chapter members-section" id="membros" data-chapter="membros">
+      <header class="section-heading reveal">
+        <div>
+          <span class="section-code">ARQUIVO DE PESSOAL // APÓS LUKE CAGE</span>
+          <h2>Quem permanece no Ninho.</h2>
+        </div>
+        <div class="long-copy">
+          <p>
+            Luke Cage morre pela terceira vez no Pátio dos Ossos, e a Regência anuncia que os Defensores terminaram com ele. No Ninho, ninguém recebe tempo para decidir se acredita. Shuri chega sozinha. Riri detecta uma transmissão. Nove sinais vitais se aproximam carregando vinte e três corpos. Kamala manda abrir os portões, e naquele gesto deixa de ser apenas a jovem que distribuía água para se tornar o centro moral de uma comunidade condenada a continuar.
+          </p>
+          <p>
+            O núcleo ativo não forma uma equipe pronta. São fugitivos, herdeiros quebrados, técnicos, batedores e jovens que possuem apenas partes do mapa deixado por Luke. Nenhum conhece o caminho completo. Para reconstruí-lo, precisarão permanecer juntos tempo suficiente para descobrir se o legado do homem inquebrável era uma rota de fuga, uma arma ou a instrução para quebrar a própria máquina.
+          </p>
+        </div>
+      </header>
+
+      <div class="member-grid">
+        <article class="member-card reveal" tabindex="0">
+      <div class="member-sigil">SK</div>
+      <div class="member-copy">
+        <span>Pantera Branca // Comando operacional</span>
+        <h3>Shuri</h3>
+        <p>Shuri vive no Ninho como Treinadora, estrategista e último vínculo técnico com a Necrópole de Wakanda. Depois da morte de Luke, carrega a parte mais amarga de sua herança: o mapa que ele fragmentou e a mentira que prometeu sustentar para salvar milhares. Ela não oferece consolo. Oferece rotas, disciplina e a possibilidade de chegar vivo ao próximo amanhecer.</p>
+      </div>
+      <i class="member-line"></i>
+    </article>
+<article class="member-card reveal" tabindex="0">
+      <div class="member-sigil">KK</div>
+      <div class="member-copy">
+        <span>Cadete Marvel // Centro moral</span>
+        <h3>Kamala Khan</h3>
+        <p>Kamala coordena água, abrigo e evacuações antes de possuir qualquer título que pareça grande o bastante para ela. Quando Luke morre, todos olham para a jovem que ainda acreditava que organização servia para proteger, não para mandar. Sua liderança nasce nesse desconforto: ela precisa abrir os portões mesmo sabendo que cada pessoa acolhida torna o Ninho mais visível.</p>
+      </div>
+      <i class="member-line"></i>
+    </article>
+<article class="member-card reveal" tabindex="0">
+      <div class="member-sigil">MM</div>
+      <div class="member-copy">
+        <span>Predador Anansi // Batedor</span>
+        <h3>Miles Morales</h3>
+        <p>Miles vigia a entrada, rouba mapas e atravessa rotas que a H.A.M.M.E.R. considera fechadas. Ele conhece o valor de parecer pequeno diante de máquinas que só procuram ameaças grandiosas. Depois de Luke, torna-se o primeiro a sair e o último a confirmar se alguém ficou para trás, mesmo quando cada retorno aumenta a chance de não voltar.</p>
+      </div>
+      <i class="member-line"></i>
+    </article>
+<article class="member-card reveal" tabindex="0">
+      <div class="member-sigil">RW</div>
+      <div class="member-copy">
+        <span>Mulher de Ferro // Engenharia</span>
+        <h3>Riri Williams</h3>
+        <p>Riri mantém o Ninho respirando com peças que deveriam ter sido lixo. Bombas de água, filtros, portas, transmissores e o Protocolo de Retorno dependem de sua capacidade de fazer máquinas obedecerem por mais algumas horas. Ela sabe que todo reparo é provisório, mas também sabe que provisório é apenas outra palavra para aquilo que ainda não morreu.</p>
+      </div>
+      <i class="member-line"></i>
+    </article>
+<article class="member-card reveal" tabindex="0">
+      <div class="member-sigil">FR</div>
+      <div class="member-copy">
+        <span>Powerhouse // Escuta do Eixo</span>
+        <h3>Franklin Richards</h3>
+        <p>Franklin ouve a estrutura do mundo como outros ouvem trovões atrás das montanhas. No Ninho, aprende a limitar alterações pequenas, porque qualquer gesto maior pode chamar a atenção do Arquiteto Fraturado. Luke lhe entregou o centro do mapa fragmentado sem explicar por quê; talvez porque algumas portas só existam para quem consegue imaginar que a parede poderia ter sido diferente.</p>
+      </div>
+      <i class="member-line"></i>
+    </article>
+<article class="member-card reveal" tabindex="0">
+      <div class="member-sigil">VR</div>
+      <div class="member-copy">
+        <span>Miss Fantástica // Estratégia</span>
+        <h3>Valéria Richards</h3>
+        <p>Valéria transforma fome, distância e probabilidade em decisões que pessoas reais precisarão suportar. Cresceu entre cálculos que tratavam vidas como resultados e agora tenta usar a mesma linguagem contra quem a ensinou. Ela não promete que um plano salvará todos. Promete apenas que cada perda será vista, contada e lembrada como escolha, nunca como acidente administrativo.</p>
+      </div>
+      <i class="member-line"></i>
+    </article>
+<article class="member-card reveal" tabindex="0">
+      <div class="member-sigil">AC</div>
+      <div class="member-copy">
+        <span>Estrela Quebrada // Rotas</span>
+        <h3>América Chavez</h3>
+        <p>América não abre o multiverso. Abre passagens pequenas, perigosas e curtas, suficientes para atravessar duas grades, uma parede ou os últimos metros entre um ferido e a segurança. Depois de ver o vazio pressionando a Redoma, aprendeu que escapar não é o mesmo que vencer. Seu heroísmo está em permanecer tempo bastante para abrir a porta outra vez.</p>
+      </div>
+      <i class="member-line"></i>
+    </article>
+<article class="member-card reveal" tabindex="0">
+      <div class="member-sigil">LL</div>
+      <div class="member-copy">
+        <span>Deus do Trovão // Proteção de rotas</span>
+        <h3>Loki Laufeyson</h3>
+        <p>Loki retornou jovem demais para carregar toda a culpa do deus que morreu e velho demais para acreditar em inocência. Treina com uma centelha que deveria ter desaparecido com Thor e protege rotas asgardianas entre tempestades secas. As runas que Luke o obrigou a memorizar eram coordenadas; agora cada raio que convoca também pode denunciar onde os sobreviventes se escondem.</p>
+      </div>
+      <i class="member-line"></i>
+    </article>
+      </div>
+    </section>
+
+    <section class="closing reveal">
+      <div class="closing-signal" aria-hidden="true"><i></i><i></i><i></i></div>
+      <span>MARCO ZERO // APÓS A TERCEIRA MORTE</span>
+      <h2>A Regência acredita que matou os Defensores.</h2>
+      <p>
+        Na Fornalha, a morte de um líder não encerra uma caravana enquanto alguém ainda souber para onde levar os feridos. Os portões do Ninho permanecem abertos. Os fragmentos do mapa começam a responder uns aos outros. A história dos Jovens Defensores começa no instante em que sobreviver deixa de ser suficiente.
+      </p>
+      <a href="https://universoaxial.tumblr.com/cronologia" target="_top"><span>Consultar a Cronologia</span><i>→</i></a>
+    </section>
+
+    <footer class="site-footer">
+      <span>MARVEL'S AXIAL // AMBIENTAÇÃO</span>
+      <a href="#fornalha">RETORNAR À FORNALHA ↑</a>
+      <span>ARQUIVOS DE CAMPO // 06</span>
+    </footer>
+  </main>
+
+  <noscript>
+    <div class="noscript">
+      O JavaScript está desativado. O conteúdo permanece disponível, mas os arquivos interativos não poderão alternar seus registros.
+    </div>
+  </noscript>
+
+  <script>
+    window.AXIAL_AMBIENCE = {"caravans": [{"code": "C-01", "name": "Defensores", "status": "ATIVA // ABRIGO E RESGATE", "ideal": "NINGUÉM FICA PARA TRÁS", "text": "Os Defensores transformaram uma caravana de veteranos em uma promessa de retorno. Sob Luke Cage, suas rotas eram escolhidas pela quantidade de pessoas que poderiam ser retiradas, não pela riqueza que seria recuperada. Depois de sua execução, o Ninho de Cinzas permanece como base fixa e coração móvel: os veículos saem, os batedores desaparecem entre as torres, mas os portões continuam abertos para quem ainda consegue chegar. Seu ideal parece simples até a água acabar, os feridos ocuparem todas as macas e alguém precisar decidir se salvar um desconhecido vale colocar toda a caravana em risco."}, {"code": "C-02", "name": "Aniquiladores", "status": "ATIVA // ROTA DE IMPACTO", "ideal": "ABRIR CAMINHO ONDE NENHUM CAMINHO SOBROU", "text": "Os Aniquiladores descendem de campeões, soldados cósmicos despojados de seus impérios e sobreviventes de guerras que já não cabem no céu fechado da Terra Axial. Eles viajam com motores grandes demais, armas reconstruídas de destroços orbitais e uma reputação que costuma chegar antes da poeira. Aceitam atravessar bloqueios, enxames de drones e zonas irradiadas quando uma passagem precisa existir apenas uma vez. Para eles, a sobrevivência não é delicada: é uma colisão calculada contra tudo que insiste em permanecer fechado."}, {"code": "C-03", "name": "Conquistadores", "status": "HOSTIL // DOMÍNIO TERRITORIAL", "ideal": "A ESTRADA PERTENCE A QUEM CONSEGUE MANTÊ-LA", "text": "Os Conquistadores não atravessam a Fornalha; dividem-na em posses. Tomam poços, pontes, depósitos e antigas estações de minério, marcando o metal com selos que mudam conforme o comandante da estação muda de nome. Oferecem proteção, mas cobram água, combustível, crianças aptas ao combate ou campeões para a arena. Seus líderes tratam mapas como coroas e acreditam que controlar uma rota é possuir todas as pessoas obrigadas a utilizá-la. Foi uma coluna dos Conquistadores que tornou o nome de Luke Cage uma sentença aberta."}, {"code": "C-04", "name": "Irmandade", "status": "ATIVA // PROTEÇÃO MUTANTE", "ideal": "NENHUM MUTANTE SERÁ ENTREGUE", "text": "A Irmandade reúne mutantes expulsos de cidades licenciadas, famílias que recusaram a triagem genética e veteranos que aprenderam a reconhecer o som dos coletores antes que eles apareçam. Suas carrocerias são revestidas com placas arrancadas de laboratórios e seus acampamentos nunca permanecem no mesmo lugar durante duas noites. Protegem nomes, linhagens e crianças, mas a proteção é severa: quem ameaça revelar uma rota descobre que a Irmandade possui uma memória mais longa que qualquer tribunal da H.A.M.M.E.R."}, {"code": "C-05", "name": "Os Sinistros", "status": "HOSTIL // CONTRATOS ESPECIALIZADOS", "ideal": "TODA FRAQUEZA PODE SER TRANSFORMADA EM MERCADO", "text": "Conhecidos nos registros antigos como Sexteto Sinistro, os Sinistros são seis funções antes de serem seis pessoas. O caçador, o químico, o engenheiro, o infiltrador, o demolidor e o carcereiro podem mudar de rosto, mas a estrutura permanece. Eles capturam campeões, recuperam tecnologias, cobram dívidas e vendem soluções para problemas que muitas vezes ajudaram a criar. Seus contratos oferecem precisão em um território de caos; a cláusula não escrita é que todo cliente termina devendo algo que ainda não sabia possuir."}, {"code": "C-06", "name": "Fugitivos", "status": "CLANDESTINA // MENORES NÃO REGISTRADOS", "ideal": "NENHUM FILHO PERTENCE AO PROJETO QUE O CRIOU", "text": "Os Fugitivos começaram como filhos de cientistas, cultistas, industriais e agentes que descobriram tarde demais o preço pago por suas famílias. Na Fornalha, acolhem jovens escapados de laboratórios, linhagens programadas e herdeiros que recusaram o lugar preparado para eles. Viajam em comboios pequenos, sem símbolos fixos, usando códigos domésticos e tecnologias que somente alguém criado dentro do sistema saberia sabotar. Seu ideal não é inocência. É o direito de escolher quem serão depois de conhecerem aquilo que os pais fizeram."}, {"code": "C-07", "name": "Campeões", "status": "ATIVA // PRESTÍGIO POPULAR", "ideal": "A VITÓRIA SÓ VALE QUANDO COMPRA UM AMANHÃ PARA TODOS", "text": "Os Campeões são vencedores de arenas menores, médicos de combate, carregadores e antigos ídolos que decidiram usar o prestígio como escudo coletivo. Entram nos Torneios para conquistar água, perdão de dívidas e corredores de passagem para comunidades sem representante. A multidão os ama porque ainda lutam como se o resultado pudesse ser justo; a H.A.M.M.E.R. os tolera porque audiência continua sendo moeda. Entre eles, a pior acusação não é perder uma luta. É vencer para si mesmo."}, {"code": "C-08", "name": "Atlas", "status": "ATIVA // CARTOGRAFIA E INTELIGÊNCIA", "ideal": "O TERRITÓRIO PERTENCE A QUEM CONSEGUE LEMBRÁ-LO", "text": "Atlas, nome herdado dos antigos Agentes Atlas, mantém mapas que contradizem os drones e arquivos que registram cidades apagadas pela manipulação gráfica. Seus integrantes misturam arqueologia, espionagem, ciência obsoleta e tecnologias de épocas que a Regência prefere tratar como mitos. Não conquistam rotas; preservam a memória delas. Para Atlas, cada poço oculto, túnel soterrado e nome verdadeiro é uma arma contra o poder que depende de convencer todos de que o mundo sempre teve a forma atual."}, {"code": "C-09", "name": "Carrascos", "status": "LICENCIADA // EXECUÇÃO E COBRANÇA", "ideal": "TODA DÍVIDA TERMINA QUANDO O DEVEDOR TERMINA", "text": "Os Carrascos possuem autorização para fazer aquilo que outras caravanas fariam escondidas. Cobram tributos atrasados, conduzem prisioneiros, recuperam desertores e executam sentenças longe das câmeras principais. Carregam armas pesadas, correntes codificadas e mandados que podem ser reescritos depois do corpo esfriar. Alguns acreditam que servem à ordem; outros apenas apreciam um mundo em que crueldade acompanhada de documento é confundida com justiça."}, {"code": "C-10", "name": "Novos Guerreiros", "status": "ATIVA // INTERVENÇÃO JOVEM", "ideal": "SER VISTO TAMBÉM PODE SER UMA FORMA DE RESISTÊNCIA", "text": "Os Novos Guerreiros são jovens demais para lembrar do mundo anterior e orgulhosos demais para aceitar que isso os torne menores. Pintam veículos, invadem transmissões e transformam resgates em mensagens públicas para contrariar a propaganda que apresenta a Fornalha como território sem heróis. Sua coragem aproxima comunidades que já haviam desistido umas das outras, mas também os empurra para riscos que veteranos reconhecem como armadilhas. Eles acreditam que desaparecer é exatamente o que a Regência deseja."}, {"code": "C-11", "name": "Mestres do Terror", "status": "HOSTIL // SABOTAGEM E EXTORSÃO", "ideal": "TODO PODER SE CURVA AO MEDO CORRETO", "text": "Os Mestres do Terror não precisam dominar um território quando conseguem dominar a expectativa de quem vive nele. Sabotam filtros, envenenam rumores, encenam ataques e depois vendem proteção contra a próxima tragédia. Seus integrantes são antigos vilões, especialistas desacreditados e sobreviventes que descobriram que o medo viaja mais depressa que qualquer caravana. Eles raramente permanecem para governar. Preferem deixar comunidades inteiras governando a si mesmas em benefício deles."}, {"code": "C-12", "name": "Hydras Vermelhas", "status": "INFILTRADA // CÉLULAS PARAMILITARES", "ideal": "NENHUMA CABEÇA É MAIOR QUE A ORGANIZAÇÃO", "text": "As Hydras Vermelhas são uma rede de células que ocupa oficinas, comboios médicos, postos de troca e pequenas milícias sem revelar a extensão do corpo ao qual pertencem. Misturam disciplina da antiga Hydra com símbolos vermelhos apropriados da nova ordem, recrutando pessoas que confundem pertencimento com salvação. Quando uma célula é descoberta, as demais negam conhecê-la e utilizam sua queda como prova de lealdade. Seu ideal promete continuidade; na prática, exige que toda identidade possa ser sacrificada para preservar a máquina."}], "hotspots": [{"code": "01", "title": "Pátio Central", "text": "O coração público do Ninho. É onde caravanas descarregam feridos, onde a água é medida e onde decisões impossíveis precisam ser anunciadas diante de todos. Depois de Luke, o pátio deixa de ser apenas área de recepção e se torna o lugar onde Kamala aprende que abrir os portões também significa aceitar os mortos que chegam com os vivos."}, {"code": "02", "title": "Enfermaria", "text": "Macas improvisadas, aparelhos reconstruídos e medicamentos guardados em caixas que já tiveram outras funções. A enfermaria não cura a Fornalha; compra tempo. Riri mantém os equipamentos funcionando, enquanto Shuri decide quais recursos serão usados agora e quais precisam permanecer intactos para uma emergência ainda pior."}, {"code": "03", "title": "Corredor Oeste", "text": "A passagem entre o setor civil e os depósitos de combustível. Estreita o bastante para ser defendida, larga o bastante para se tornar um túmulo coletivo quando as portas fecham. Toda pessoa do Ninho conhece o corredor e evita perguntar quem terá autoridade para selá-lo durante um ataque."}, {"code": "04", "title": "Túneis de Evacuação", "text": "Rotas subterrâneas usadas por crianças, feridos e pessoas que não podem aparecer nos registros. Algumas terminam em sucata; outras ligam-se ao Protocolo de Retorno de Riri ou às portas curtas de América. Nenhum mapa contém todas as saídas, porque Luke acreditava que uma rota completa era apenas uma confissão esperando interrogatório."}, {"code": "05", "title": "Oficina e Rádio", "text": "A oficina de Riri divide paredes com o rádio clandestino. Metal queimado, cabos, placas de memória e vozes chegam ao mesmo lugar. É ali que o Ninho escuta caravanas perdidas, avisos de torres e gravações que talvez pertençam a continuidades anteriores. A oficina conserta máquinas; o rádio tenta consertar a certeza de que alguém ainda responde."}]};
+  </script>
+  <script>
+(() => {
+  'use strict';
+
+  const $ = (selector, scope = document) => scope.querySelector(selector);
+  const $$ = (selector, scope = document) => [...scope.querySelectorAll(selector)];
+  const data = window.AXIAL_AMBIENCE || { caravans: [], hotspots: [] };
+  const body = document.body;
+  const menuButton = $('#mobileMenuToggle');
+  const scrim = $('#railScrim');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function releaseBoot() {
+    if (typeof window.__AXIAL_RELEASE_BOOT__ === 'function') {
+      window.__AXIAL_RELEASE_BOOT__();
+      return;
+    }
+    $('#bootScreen')?.classList.add('is-hidden');
+  }
+
+  function setMenu(open) {
+    body.classList.toggle('menu-open', open);
+    menuButton?.setAttribute('aria-expanded', String(open));
+  }
+
+  menuButton?.addEventListener('click', () => setMenu(!body.classList.contains('menu-open')));
+  scrim?.addEventListener('click', () => setMenu(false));
+  $$('.site-nav a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') setMenu(false);
+  });
+
+  // Scroll reveal
+  const revealObserver = 'IntersectionObserver' in window
+    ? new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: .1, rootMargin: '0px 0px -4% 0px' })
+    : null;
+
+  $$('.reveal').forEach((element, index) => {
+    element.style.transitionDelay = `${Math.min(index * 28, 190)}ms`;
+    if (revealObserver) revealObserver.observe(element);
+    else element.classList.add('is-visible');
+  });
+
+  // Chapter navigation / scrollspy
+  const chapterLinks = $$('.chapter-nav a');
+  const chapters = $$('[data-chapter]');
+  const chapterMap = new Map(chapterLinks.map(link => [link.getAttribute('href').slice(1), link]));
+
+  if ('IntersectionObserver' in window) {
+    const chapterObserver = new IntersectionObserver(entries => {
+      const visible = entries
+        .filter(entry => entry.isIntersecting)
+        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+      if (!visible) return;
+      chapterLinks.forEach(link => link.classList.remove('active'));
+      chapterMap.get(visible.target.id)?.classList.add('active');
+    }, { threshold: [0.22, .45], rootMargin: '-18% 0px -56% 0px' });
+    chapters.forEach(chapter => chapterObserver.observe(chapter));
+  }
+
+  document.addEventListener('click', event => {
+    const local = event.target.closest('a[href^="#"]');
+    if (!local) return;
+    const target = document.querySelector(local.getAttribute('href'));
+    if (!target) return;
+    event.preventDefault();
+    target.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth' });
+  });
+
+  // Laws
+  $$('.law-card').forEach(card => {
+    const button = $('button', card);
+    const toggle = () => {
+      const revealed = card.classList.toggle('revealed');
+      $('span', button).textContent = revealed ? 'Retornar ao texto oficial' : 'Revelar significado real';
+    };
+    button?.addEventListener('click', event => {
+      event.stopPropagation();
+      toggle();
+    });
+    card.addEventListener('dblclick', toggle);
+    card.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        toggle();
+      }
+    });
+  });
+
+  // Caravan console
+  const caravanCode = $('#caravanCode');
+  const caravanName = $('#caravanName');
+  const caravanStatus = $('#caravanStatus');
+  const caravanIdeal = $('#caravanIdeal');
+  const caravanText = $('#caravanText');
+
+  $$('.caravan-node').forEach(button => {
+    button.addEventListener('click', () => {
+      const index = Number(button.dataset.caravan);
+      const item = data.caravans[index];
+      if (!item) return;
+
+      $$('.caravan-node').forEach(node => {
+        node.classList.remove('active');
+        node.setAttribute('aria-pressed', 'false');
+      });
+      button.classList.add('active');
+      button.setAttribute('aria-pressed', 'true');
+
+      const record = $('#caravanRecord');
+      record?.animate(
+        [{ opacity: .3, transform: 'translateX(14px)' }, { opacity: 1, transform: 'none' }],
+        { duration: reducedMotion ? 1 : 420, easing: 'cubic-bezier(.2,.75,.2,1)' }
+      );
+
+      caravanCode.textContent = `${item.code} // REGISTRO ATIVO`;
+      caravanName.textContent = item.name;
+      caravanStatus.textContent = item.status;
+      if (caravanIdeal) caravanIdeal.textContent = item.ideal || 'IDEAL NÃO DECLARADO';
+      caravanText.textContent = item.text;
+    });
+  });
+
+  // Base hotspots
+  const baseCode = $('#baseCode');
+  const baseTitle = $('#baseTitle');
+  const baseText = $('#baseText');
+
+  $$('.base-hotspot').forEach(button => {
+    button.addEventListener('click', () => {
+      const index = Number(button.dataset.hotspot);
+      const item = data.hotspots[index];
+      if (!item) return;
+
+      $$('.base-hotspot').forEach(node => {
+        node.classList.remove('active');
+        node.setAttribute('aria-pressed', 'false');
+      });
+      button.classList.add('active');
+      button.setAttribute('aria-pressed', 'true');
+
+      const record = $('#baseRecord');
+      record?.animate(
+        [{ opacity: .35, transform: 'translateY(12px)' }, { opacity: 1, transform: 'none' }],
+        { duration: reducedMotion ? 1 : 420, easing: 'cubic-bezier(.2,.75,.2,1)' }
+      );
+
+      baseCode.textContent = `${item.code} // SETOR INTERNO`;
+      baseTitle.textContent = item.title;
+      baseText.textContent = item.text;
+    });
+  });
+
+  // Subtle image tilt
+  if (!reducedMotion && window.matchMedia('(pointer: fine)').matches) {
+    $$('.analog-image').forEach(image => {
+      image.addEventListener('pointermove', event => {
+        const rect = image.getBoundingClientRect();
+        const x = (event.clientX - rect.left) / rect.width - .5;
+        const y = (event.clientY - rect.top) / rect.height - .5;
+        image.style.transform =
+          `perspective(1200px) rotateY(${x * 2.5}deg) rotateX(${y * -2.5}deg)`;
+      });
+      image.addEventListener('pointerleave', () => image.style.transform = '');
+    });
+  }
+
+  window.setTimeout(releaseBoot, 1450);
+})();
+</script>
+</body>
+</html>

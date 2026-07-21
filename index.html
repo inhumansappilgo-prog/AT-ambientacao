@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#050506">
+  <meta name="description" content="Ambientação oficial da Fornalha e dos Jovens Defensores na Terra Axial.">
+  <title>MARVEL'S AXIAL // AMBIENTAÇÃO</title>
+
+  <link rel="icon" type="image/png" href="https://i.imgur.com/yiuD6Ad.png">
+  <link rel="apple-touch-icon" href="https://i.imgur.com/yiuD6Ad.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Share+Tech+Mono&family=Teko:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css?v=20260721-amb1">
+</head>
+<body>
+  <div class="boot-screen" id="bootScreen" aria-hidden="true">
+    <div class="boot-grid"></div>
+    <div class="boot-core">
+      <span>DEFENDERS PAD // CARTOGRAFIA NÃO AUTORIZADA</span>
+      <strong>RECONSTRUINDO<br>A FORNALHA</strong>
+      <div class="boot-progress"><i></i></div>
+      <small>SEIS ARQUIVOS DE CAMPO SINCRONIZADOS</small>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      function releaseBoot() {
+        var screen = document.getElementById('bootScreen');
+        if (!screen) return;
+        screen.classList.add('is-hidden');
+        window.setTimeout(function () {
+          if (screen && screen.parentNode) screen.parentNode.removeChild(screen);
+        }, 850);
+      }
+      window.__AXIAL_RELEASE_BOOT__ = releaseBoot;
+      window.setTimeout(releaseBoot, 3100);
+      window.addEventListener('load', function () {
+        window.setTimeout(releaseBoot, 1450);
+      }, { once: true });
+      window.addEventListener('error', function () {
+        window.setTimeout(releaseBoot, 250);
+      });
+    })();
+  </script>
+
+  <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button"
+    aria-controls="siteRail" aria-expanded="false">
+    <span></span><span></span><span></span><b>MENU</b>
+  </button>
+
+  <aside class="site-rail" id="siteRail">
+    <div class="rail-noise"></div>
+
+    <a class="brand-lockup"
+      href="https://universoaxial.tumblr.com/home"
+      target="_top"
+      aria-label="Terra Axial — página inicial">
+      <img
+        src="https://i.imgur.com/Rrok7Tf.png"
+        onerror="this.onerror=null;this.src='https://i.imgur.com/5UEkjjS.png'"
+        alt="Logo Terra Axial">
+      <span>ARQUIVO // AMBIENTAÇÃO</span>
+    </a>
+
+    <div class="holo-spine" aria-hidden="true"><i></i><i></i><i></i></div>
+
+    <nav class="site-nav" aria-label="Navegação principal">
+      <a href="https://universoaxial.tumblr.com/home" target="_top">
+        <span>01</span><b>Início</b>
+      </a>
+      <a href="https://universoaxial.tumblr.com/cronologia" target="_top">
+        <span>02</span><b>Cronologia</b>
+      </a>
+      <a href="https://universoaxial.tumblr.com/ambientacao" target="_top"
+        class="active" aria-current="page">
+        <span>03</span><b>Ambientação</b>
+      </a>
+      <a href="https://universoaxial.tumblr.com/pacotes" target="_top">
+        <span>04</span><b>Pacotes</b>
+      </a>
+      <a href="https://universoaxial.tumblr.com/legados" target="_top">
+        <span>05</span><b>Legados</b>
+      </a>
+      <a href="https://universoaxial.tumblr.com/extras" target="_top">
+        <span>06</span><b>Extras</b>
+      </a>
+    </nav>
+
+    <div class="rail-terminal">
+      <div><span>SETOR</span><b>FORNALHA</b></div>
+      <div><span>STATUS</span><b class="online">HOSTIL</b></div>
+      <div><span>CARAVANAS</span><b>12</b></div>
+      <p><i></i> MAPAS PARCIALMENTE CORROMPIDOS</p>
+    </div>
+  </aside>
+
+  <div class="rail-scrim" id="railScrim" aria-hidden="true"></div>
+
+  <main class="page-shell">
+    <nav class="chapter-nav" aria-label="Arquivos de ambientação">
+      <a href="#fornalha" class="active"><span>01</span><b>Fornalha</b></a>
+      <a href="#torneios"><span>02</span><b>Torneios</b></a>
+      <a href="#caravanas"><span>03</span><b>Caravanas</b></a>
+      <a href="#leis"><span>04</span><b>Leis</b></a>
+      <a href="#ninho"><span>05</span><b>Ninho</b></a>
+      <a href="#membros"><span>06</span><b>Membros</b></a>
+    </nav>
+
+    <section class="hero topic-background topic-background-fornalha" id="fornalha" data-chapter="fornalha">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-copy topic-reading-panel reveal">
+        <div class="eyebrow"><i></i> AMBIENTAÇÃO // ARQUIVO DE TERRITÓRIO</div>
+        <h1><span>A</span>FORNALHA</h1>
+        <p class="hero-subtitle">ARENA, CIDADE-ESTADO, PRISÃO E MÁQUINA DE PRODUZIR SOBREVIVENTES.</p>
+
+        <div class="long-copy">
+          <p>
+            A Fornalha começa onde os mapas da H.A.M.M.E.R. deixam de ser honestos. Nas telas de Thanópolis, ela aparece como uma zona industrial de recuperação, um território severo onde condenados trabalham para pagar a dívida de continuar vivos. Vista de perto, é outra coisa: um deserto vermelho atravessado por torres de vigilância, ferrovias que transportam minério e corpos, cidades de sucata construídas ao redor de poços envenenados e arenas cujo brilho pode ser visto muito antes de se ouvir o primeiro grito.
+          </p>
+          <p>
+            O céu nunca oferece abrigo. Tempestades secas arrastam vidro moído, cinzas e restos de máquinas pelos caminhos. Quando chove, a água chega negra, pesada de óleo e resíduos das fundições. Os drones alteram imagens, desviam viajantes e fazem comunidades inteiras desaparecerem dos registros exteriores. Para quem vive além das fronteiras, a Fornalha é uma mancha sem detalhes. Para quem nasceu nela, cada ponte, duto e pilha de metal possui o nome de alguém que morreu para mantê-los em pé.
+          </p>
+          <p>
+            A Regência a construiu para converter sobrevivência em competição. Tudo é medido: a quantidade de água que um corpo consome, a distância que pode caminhar, o peso que consegue carregar e o número de pessoas que aceita abandonar. Mas a Fornalha produz um erro que nenhum cálculo consegue eliminar. Pessoas obrigadas a depender umas das outras começam a inventar lealdades que não constam nos protocolos. É dessas lealdades que surgem as caravanas, os campeões e, por fim, os Jovens Defensores.
+          </p>
+        </div>
+      </div>
+
+      <div class="topic-background-hud reveal">
+        <span>VISUAL // SETOR FORNALHA</span>
+        <b>ENTRADA CONTROLADA // SAÍDA NÃO CONFIRMADA</b>
+      </div>
+
+<div class="hero-stats">
+        <div><span>FUNÇÃO</span><b>CONTENÇÃO E SELEÇÃO</b></div>
+        <div><span>CLIMA</span><b>VERMELHO // TÓXICO</b></div>
+        <div><span>AUTORIDADE</span><b>H.A.M.M.E.R. / FISK</b></div>
+        <div><span>RISCO</span><b>HEROÍSMO COLETIVO</b></div>
+      </div>
+    </section>
+
+    <section class="chapter split-section topic-background topic-background-torneios" id="torneios" data-chapter="torneios">
+
+      <div class="topic-background-hud tournament-hud reveal">
+        <span>ARQUIVO 02 // TORNEIOS</span>
+        <b>ESPETÁCULO AUTORIZADO // RESULTADO COMERCIAL</b>
+      </div>
+
+<article class="chapter-copy topic-reading-panel reveal">
+        <span class="section-code">ARQUIVO DE ESPETÁCULO // TORNEIOS</span>
+        <h2>Os Torneios dos Campeões</h2>
+        <div class="long-copy">
+          <p>
+            Os Torneios dos Campeões são o grande teatro da Fornalha. A H.A.M.M.E.R. diz que foram criados para reduzir guerras entre caravanas, permitindo que disputas por água, território e equipamento fossem resolvidas por representantes escolhidos. A promessa parece civilizada até a primeira luta. Comunidades inteiras depositam sua sobrevivência sobre um único corpo, enquanto as arquibancadas apostam quantos ossos ele perderá antes de cair.
+          </p>
+          <p>
+            As Rodadas de Prestígio são transmitidas para setores privilegiados de Thanópolis. Nelas, o sofrimento da Fornalha recebe iluminação limpa, narradores treinados e estatísticas que transformam desespero em entretenimento. Um campeão pode conquistar comida para mil pessoas, perdão para uma dívida ou passagem por uma rota fechada. Também pode perder tudo porque um patrocinador decidiu que o adversário oferecia uma história melhor.
+          </p>
+          <p>
+            Vencer não significa liberdade. Os melhores campeões desaparecem depois da celebração, retirados das arenas por equipes médicas que não respondem às caravanas. Alguns retornam alterados; outros passam a existir apenas em registros de continuidade, bancos genéticos ou rumores sobre âncoras usadas nos Eventos Brancos. A verdade que circula entre os veteranos é simples: a arena não escolhe quem sairá da Fornalha. Escolhe qual parte do vencedor ainda será útil ao regime.
+          </p>
+          <p>
+            Luke Cage tornou-se perigoso não porque venceu, mas porque se recusou a matar adversários derrotados. Cada vida poupada transformava a arena em prova de que as regras não eram inevitáveis. Quando crianças passaram a apostar não em quantas pessoas Luke destruiria, mas em quantas salvaria, Fisk compreendeu que o espetáculo estava produzindo um símbolo em vez de obediência.
+          </p>
+        </div>
+
+        <div class="tournament-meter" aria-label="Ciclo do torneio">
+          <div><span>01</span><b>SELEÇÃO</b></div>
+          <i></i>
+          <div><span>02</span><b>PRESTÍGIO</b></div>
+          <i></i>
+          <div><span>03</span><b>VITÓRIA</b></div>
+          <i></i>
+          <div><span>04</span><b>COLETA</b></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="chapter caravans-section" id="caravanas" data-chapter="caravanas">
+      <header class="section-heading reveal">
+        <div>
+          <span class="section-code">ARQUIVO DE MOBILIDADE // DOZE LICENÇAS</span>
+          <h2>As Doze Caravanas</h2>
+        </div>
+        <div class="long-copy">
+          <p>
+            A Fornalha reconhece doze caravanas permanentes, não porque doze seja um número sagrado, mas porque é a quantidade que a H.A.M.M.E.R. consegue vigiar, taxar e colocar umas contra as outras sem perder o controle das rotas. Cada licença funciona como bandeira, cidade móvel e sentença coletiva. Quando uma caravana cai, o código permanece disponível para ser herdado por outra comunidade, como se pessoas fossem apenas peças substituídas dentro do mesmo veículo.
+          </p>
+          <p>
+            Os Defensores abrem os portões para feridos; os Aniquiladores quebram bloqueios; os Conquistadores tomam estradas; a Irmandade esconde mutantes; e os Sinistros convertem fraquezas em contratos. Fugitivos recusam a herança dos próprios criadores, Campeões compram futuros com vitórias, Atlas preserva mapas que o regime apagou e os Novos Guerreiros fazem da visibilidade uma arma. Do outro lado, Carrascos, Mestres do Terror e Hydras Vermelhas prosperam porque a Fornalha também recompensa quem transforma medo em administração.
+          </p>
+          <p>
+            Nenhuma dessas comunidades é simples. Mesmo as mais nobres precisam escolher quem receberá água primeiro; mesmo as mais cruéis possuem crianças, mecânicos e pessoas que acreditam estar protegendo alguma coisa. Na Fornalha, o ideal de uma caravana é aquilo que ela escreve em sua bandeira. Seu verdadeiro caráter aparece quando seguir esse ideal começa a custar vidas.
+          </p>
+</div>
+      </header>
+
+      <figure class="caravan-banner analog-image reveal">
+        <img src="https://i.imgur.com/AX8aHNQ.png"
+          alt="As Doze Caravanas da Fornalha"
+          loading="lazy"
+          decoding="async"
+          referrerpolicy="no-referrer">
+        <figcaption><span>VISUAL // DOZE ROTAS</span><b>CIDADES QUE SE RECUSAM A PARAR</b></figcaption>
+      </figure>
+
+      <div class="caravan-console reveal">
+        <div class="caravan-wheel">
+          <div class="wheel-core">
+            <strong>12</strong>
+            <span>CARAVANAS</span>
+          </div>
+                    <button class="caravan-node active" type="button"
+        data-caravan="0" style="--i:0;" aria-pressed="true">
+            <span>C-01</span><b>Defensores</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="1" style="--i:1;" aria-pressed="false">
+            <span>C-02</span><b>Aniquiladores</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="2" style="--i:2;" aria-pressed="false">
+            <span>C-03</span><b>Conquistadores</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="3" style="--i:3;" aria-pressed="false">
+            <span>C-04</span><b>Irmandade</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="4" style="--i:4;" aria-pressed="false">
+            <span>C-05</span><b>Os Sinistros</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="5" style="--i:5;" aria-pressed="false">
+            <span>C-06</span><b>Fugitivos</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="6" style="--i:6;" aria-pressed="false">
+            <span>C-07</span><b>Campeões</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="7" style="--i:7;" aria-pressed="false">
+            <span>C-08</span><b>Atlas</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="8" style="--i:8;" aria-pressed="false">
+            <span>C-09</span><b>Carrascos</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="9" style="--i:9;" aria-pressed="false">
+            <span>C-10</span><b>Novos Guerreiros</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="10" style="--i:10;" aria-pressed="false">
+            <span>C-11</span><b>Mestres do Terror</b>
+          </button>
+          <button class="caravan-node" type="button"
+        data-caravan="11" style="--i:11;" aria-pressed="false">
+            <span>C-12</span><b>Hydras Vermelhas</b>
+          </button>
+          <i class="wheel-ring ring-a"></i>
+          <i class="wheel-ring ring-b"></i>
+        </div>
+
+        <article class="caravan-record" id="caravanRecord" aria-live="polite">
+          <span id="caravanCode">C-01 // REGISTRO ATIVO</span>
+          <h3 id="caravanName">Defensores</h3>
+          <b id="caravanStatus">ATIVA // ABRIGO E RESGATE</b>
+          <div class="caravan-ideal">
+            <span>IDEAL DECLARADO</span>
+            <strong id="caravanIdeal">NINGUÉM FICA PARA TRÁS</strong>
+          </div>
+          <p id="caravanText">Os Defensores transformaram uma caravana de veteranos em uma promessa de retorno. Sob Luke Cage, suas rotas eram escolhidas pela quantidade de pessoas que poderiam ser retiradas, não pela riqueza que seria recuperada. Depois de sua execução, o Ninho de Cinzas permanece como base fixa e coração móvel: os veículos saem, os batedores desaparecem entre as torres, mas os portões continuam abertos para quem ainda consegue chegar. Seu ideal parece simples até a água acabar, os feridos ocuparem todas as macas e alguém precisar decidir se salvar um desconhecido vale colocar toda a caravana em risco.</p>
+          <div class="record-footer"><i></i><span>SELECIONE OUTRO NÓ PARA CONSULTAR</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="chapter laws-section" id="leis" data-chapter="leis">
+      <header class="section-heading reveal">
+        <div>
+          <span class="section-code">ARQUIVO JURÍDICO // LEIS DA FORNALHA</span>
+          <h2>A ordem escrita e a verdade vivida.</h2>
+        </div>
+        <div class="long-copy">
+          <p>
+            As leis da Fornalha foram redigidas para transformar violência em procedimento. Nenhuma delas menciona fome, medo ou abandono. Falam de produtividade, patrimônio, retorno e estabilidade. É assim que a Regência prefere seus crimes: numerados, carimbados e repetidos até que pareçam parte natural do mundo.
+          </p>
+          <p>
+            Os sobreviventes conservam outra versão. Cada lei possui uma tradução transmitida entre caravanas, geralmente ensinada antes mesmo que uma criança aprenda a ler o texto oficial. Clique em cada protocolo para revelar aquilo que a placa não diz, mas todo habitante já precisou compreender.
+          </p>
+        </div>
+      </header>
+
+      <div class="law-grid">
+        <article class="law-card reveal" tabindex="0" data-law="0">
+      <div class="law-number">I</div>
+      <span>PROTOCOLO DA FORNALHA</span>
+      <h3>Lei da Contagem</h3>
+      <div class="law-copy law-official">
+        <small>TEXTO OFICIAL</small>
+        <p>Todo habitante, viajante, campeão ou recém-nascido deve possuir registro de espécie, capacidade, função e utilidade. A ausência de registro constitui recusa de cidadania e autoriza apreensão imediata para triagem.</p>
+      </div>
+      <div class="law-copy law-truth">
+        <small>TRADUÇÃO DOS SOBREVIVENTES</small>
+        <p>Na Fornalha, ser contado significa pertencer ao inventário de alguém. Quem não recebe número não recebe água, mas também não pode ser localizado com facilidade. Por isso as mães esperam três noites antes de nomear os filhos, e os batedores aprendem a apagar pegadas antes de aprender a ler.</p>
+      </div>
+      <button type="button"><span>Revelar significado real</span><i>↻</i></button>
+    </article>
+<article class="law-card reveal" tabindex="0" data-law="1">
+      <div class="law-number">II</div>
+      <span>PROTOCOLO DA FORNALHA</span>
+      <h3>Lei da Ração</h3>
+      <div class="law-copy law-official">
+        <small>TEXTO OFICIAL</small>
+        <p>Alimento, água, abrigo e medicação serão distribuídos segundo produtividade, risco assumido e contribuição para a estabilidade regional. Desperdício constitui sabotagem econômica.</p>
+      </div>
+      <div class="law-copy law-truth">
+        <small>TRADUÇÃO DOS SOBREVIVENTES</small>
+        <p>Fisk chama fome de cálculo porque a palavra crueldade não cabe em uma planilha. Cada caravana mantém dois livros: o que mostra aos fiscais e o que revela quem comeu menos para uma criança sobreviver. O segundo livro é sempre mais verdadeiro e quase sempre termina manchado de sangue.</p>
+      </div>
+      <button type="button"><span>Revelar significado real</span><i>↻</i></button>
+    </article>
+<article class="law-card reveal" tabindex="0" data-law="2">
+      <div class="law-number">III</div>
+      <span>PROTOCOLO DA FORNALHA</span>
+      <h3>Lei do Ferro</h3>
+      <div class="law-copy law-official">
+        <small>TEXTO OFICIAL</small>
+        <p>Toda máquina, arma, prótese ou estrutura recuperada no território pertence à autoridade que reconheceu sua descoberta. A posse não declarada caracteriza apropriação de patrimônio da Regência.</p>
+      </div>
+      <div class="law-copy law-truth">
+        <small>TRADUÇÃO DOS SOBREVIVENTES</small>
+        <p>Nada na Fornalha pertence a quem encontrou. Pertence a quem consegue defendê-lo até o amanhecer. Parafusos, filtros de água e baterias são guardados como joias; cadáveres de drones são despidos antes de esfriarem; e uma porta de metal vale mais que uma promessa quando chega a temporada das tempestades.</p>
+      </div>
+      <button type="button"><span>Revelar significado real</span><i>↻</i></button>
+    </article>
+<article class="law-card reveal" tabindex="0" data-law="3">
+      <div class="law-number">IV</div>
+      <span>PROTOCOLO DA FORNALHA</span>
+      <h3>Lei do Retorno</h3>
+      <div class="law-copy law-official">
+        <small>TEXTO OFICIAL</small>
+        <p>Toda caravana licenciada deverá retornar ao ponto de origem dentro da janela determinada. Atrasos não autorizados serão tratados como deserção, contaminação ou perda operacional.</p>
+      </div>
+      <div class="law-copy law-truth">
+        <small>TRADUÇÃO DOS SOBREVIVENTES</small>
+        <p>A lei não exige que todos retornem. Exige apenas que o número da caravana volte a aparecer no portão. Às vezes chegam nove pessoas carregando vinte e três corpos. Às vezes chega apenas o veículo, guiado por um piloto que não reconhece os próprios passageiros. Os fiscais registram presença e fecham o livro.</p>
+      </div>
+      <button type="button"><span>Revelar significado real</span><i>↻</i></button>
+    </article>
+<article class="law-card reveal" tabindex="0" data-law="4">
+      <div class="law-number">V</div>
+      <span>PROTOCOLO DA FORNALHA</span>
+      <h3>Lei do Campeão</h3>
+      <div class="law-copy law-official">
+        <small>TEXTO OFICIAL</small>
+        <p>Conflitos de território, dívida ou acesso poderão ser resolvidos nos Torneios dos Campeões. O resultado homologado pela arena substitui qualquer reivindicação anterior.</p>
+      </div>
+      <div class="law-copy law-truth">
+        <small>TRADUÇÃO DOS SOBREVIVENTES</small>
+        <p>A arena transforma injustiça em espetáculo e chama o vencedor de legítimo. Uma comunidade pode perder um poço porque seu campeão caiu, mesmo que o homem do outro lado tenha sido alimentado durante meses pela H.A.M.M.E.R. Quando o público grita, a fraude recebe o som de uma verdade.</p>
+      </div>
+      <button type="button"><span>Revelar significado real</span><i>↻</i></button>
+    </article>
+<article class="law-card reveal" tabindex="0" data-law="5">
+      <div class="law-number">VI</div>
+      <span>PROTOCOLO DA FORNALHA</span>
+      <h3>Lei da Coleta</h3>
+      <div class="law-copy law-official">
+        <small>TEXTO OFICIAL</small>
+        <p>Corpos sem reivindicação autorizada, ativos biologicamente viáveis e materiais de interesse científico deverão ser entregues aos coletores. A retenção constitui obstrução dos protocolos de continuidade.</p>
+      </div>
+      <div class="law-copy law-truth">
+        <small>TRADUÇÃO DOS SOBREVIVENTES</small>
+        <p>Na Fornalha, até os mortos podem ser confiscados. Famílias enterram dentes e pedaços de tecido para que alguma parte permaneça fora dos laboratórios. Luke Cage não recebeu túmulo porque a Regência considerou sua carne mais útil que o luto de quem ficou.</p>
+      </div>
+      <button type="button"><span>Revelar significado real</span><i>↻</i></button>
+    </article>
+<article class="law-card reveal" tabindex="0" data-law="6">
+      <div class="law-number">VII</div>
+      <span>PROTOCOLO DA FORNALHA</span>
+      <h3>Lei da Memória</h3>
+      <div class="law-copy law-official">
+        <small>TEXTO OFICIAL</small>
+        <p>Relatos incompatíveis com o arquivo reconhecido deverão ser entregues para correção, avaliação e tratamento. A repetição de versões não homologadas constitui contágio simbólico.</p>
+      </div>
+      <div class="law-copy law-truth">
+        <small>TRADUÇÃO DOS SOBREVIVENTES</small>
+        <p>Esta é a lei que todos violam em silêncio. Os velhos contam histórias perto de motores para que os microfones não compreendam. Crianças aprendem nomes proibidos como canções sem refrão. A Fornalha existe para produzir lembranças que sobrevivam às correções do mundo; por isso recordar é o crime que o regime mais teme.</p>
+      </div>
+      <button type="button"><span>Revelar significado real</span><i>↻</i></button>
+    </article>
+      </div>
+    </section>
+
+    <section class="chapter base-section" id="ninho" data-chapter="ninho">
+      <header class="section-heading reveal">
+        <div>
+          <span class="section-code">ARQUIVO DE RESISTÊNCIA // CARAVANA C-01</span>
+          <h2>O Ninho de Cinzas</h2>
+        </div>
+        <div class="long-copy">
+          <p>
+            A Base dos Defensores não foi construída para durar. Cresceu ao redor de contêineres queimados, plataformas de mineração abandonadas e veículos que deixaram de funcionar longe demais de qualquer oficina. Luke Cage transformou o amontoado em abrigo porque percebeu que a Fornalha já possuía fortalezas demais e lugares seguros de menos. Cada parede do Ninho foi erguida para proteger pessoas, não para impressionar inimigos.
+          </p>
+          <p>
+            Depois da morte de Luke, a base permanece como uma das Doze Caravanas mesmo quando não está em movimento. Seus veículos saem, suas equipes atravessam rotas e seus portões recebem quem retorna, mas o Ninho tornou-se o ponto para o qual todos tentam voltar. Isso o transforma em lar e fraqueza. A H.A.M.M.E.R. pode destruir um acampamento; destruir a ideia de retorno exige encontrar todas as pessoas que ainda sabem o caminho.
+          </p>
+        </div>
+      </header>
+
+      <div class="base-console reveal">
+        <figure class="base-map analog-image">
+          <img src="https://i.imgur.com/zNkST5J.png"
+            alt="Base dos Defensores, o Ninho de Cinzas"
+            loading="lazy"
+            decoding="async"
+            referrerpolicy="no-referrer">
+          <button class="base-hotspot active" type="button"
+        data-hotspot="0" style="--x:24%;--y:31%;"
+        aria-label="Pátio Central" aria-pressed="true">
+      <span>01</span>
+    </button>
+<button class="base-hotspot" type="button"
+        data-hotspot="1" style="--x:67%;--y:38%;"
+        aria-label="Enfermaria" aria-pressed="false">
+      <span>02</span>
+    </button>
+<button class="base-hotspot" type="button"
+        data-hotspot="2" style="--x:48%;--y:58%;"
+        aria-label="Corredor Oeste" aria-pressed="false">
+      <span>03</span>
+    </button>
+<button class="base-hotspot" type="button"
+        data-hotspot="3" style="--x:80%;--y:72%;"
+        aria-label="Túneis de Evacuação" aria-pressed="false">
+      <span>04</span>
+    </button>
+<button class="base-hotspot" type="button"
+        data-hotspot="4" style="--x:34%;--y:79%;"
+        aria-label="Oficina e Rádio" aria-pressed="false">
+      <span>05</span>
+    </button>
+          <figcaption><span>MAPA PARCIAL // NINHO DE CINZAS</span><b>CLIQUE NOS PONTOS</b></figcaption>
+        </figure>
+
+        <article class="base-record" id="baseRecord" aria-live="polite">
+          <span id="baseCode">01 // SETOR INTERNO</span>
+          <h3 id="baseTitle">Pátio Central</h3>
+          <p id="baseText">O coração público do Ninho. É onde caravanas descarregam feridos, onde a água é medida e onde decisões impossíveis precisam ser anunciadas diante de todos. Depois de Luke, o pátio deixa de ser apenas área de recepção e se torna o lugar onde Kamala aprende que abrir os portões também significa aceitar os mortos que chegam com os vivos.</p>
+          <div class="base-system">
+            <div><span>ABRIGO</span><b>OPERACIONAL</b></div>
+            <div><span>ÁGUA</span><b>RACIONADA</b></div>
+            <div><span>RÁDIO</span><b>CLANDESTINO</b></div>
+            <div><span>PORTÕES</span><b>ABERTOS</b></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="chapter members-section" id="membros" data-chapter="membros">
+      <header class="section-heading reveal">
+        <div>
+          <span class="section-code">ARQUIVO DE PESSOAL // APÓS LUKE CAGE</span>
+          <h2>Quem permanece no Ninho.</h2>
+        </div>
+        <div class="long-copy">
+          <p>
+            Luke Cage morre pela terceira vez no Pátio dos Ossos, e a Regência anuncia que os Defensores terminaram com ele. No Ninho, ninguém recebe tempo para decidir se acredita. Shuri chega sozinha. Riri detecta uma transmissão. Nove sinais vitais se aproximam carregando vinte e três corpos. Kamala manda abrir os portões, e naquele gesto deixa de ser apenas a jovem que distribuía água para se tornar o centro moral de uma comunidade condenada a continuar.
+          </p>
+          <p>
+            O núcleo ativo não forma uma equipe pronta. São fugitivos, herdeiros quebrados, técnicos, batedores e jovens que possuem apenas partes do mapa deixado por Luke. Nenhum conhece o caminho completo. Para reconstruí-lo, precisarão permanecer juntos tempo suficiente para descobrir se o legado do homem inquebrável era uma rota de fuga, uma arma ou a instrução para quebrar a própria máquina.
+          </p>
+        </div>
+      </header>
+
+      <div class="member-grid">
+        <article class="member-card reveal" tabindex="0">
+      <div class="member-sigil">SK</div>
+      <div class="member-copy">
+        <span>Pantera Branca // Comando operacional</span>
+        <h3>Shuri</h3>
+        <p>Shuri vive no Ninho como Treinadora, estrategista e último vínculo técnico com a Necrópole de Wakanda. Depois da morte de Luke, carrega a parte mais amarga de sua herança: o mapa que ele fragmentou e a mentira que prometeu sustentar para salvar milhares. Ela não oferece consolo. Oferece rotas, disciplina e a possibilidade de chegar vivo ao próximo amanhecer.</p>
+      </div>
+      <i class="member-line"></i>
+    </article>
+<article class="member-card reveal" tabindex="0">
+      <div class="member-sigil">KK</div>
+      <div class="member-copy">
+        <span>Cadete Marvel // Centro moral</span>
+        <h3>Kamala Khan</h3>
+        <p>Kamala coordena água, abrigo e evacuações antes de possuir qualquer título que pareça grande o bastante para ela. Quando Luke morre, todos olham para a jovem que ainda acreditava que organização servia para proteger, não para mandar. Sua liderança nasce nesse desconforto: ela precisa abrir os portões mesmo sabendo que cada pessoa acolhida torna o Ninho mais visível.</p>
+      </div>
+      <i class="member-line"></i>
+    </article>
+<article class="member-card reveal" tabindex="0">
+      <div class="member-sigil">MM</div>
+      <div class="member-copy">
+        <span>Predador Anansi // Batedor</span>
+        <h3>Miles Morales</h3>
+        <p>Miles vigia a entrada, rouba mapas e atravessa rotas que a H.A.M.M.E.R. considera fechadas. Ele conhece o valor de parecer pequeno diante de máquinas que só procuram ameaças grandiosas. Depois de Luke, torna-se o primeiro a sair e o último a confirmar se alguém ficou para trás, mesmo quando cada retorno aumenta a chance de não voltar.</p>
+      </div>
+      <i class="member-line"></i>
+    </article>
+<article class="member-card reveal" tabindex="0">
+      <div class="member-sigil">RW</div>
+      <div class="member-copy">
+        <span>Mulher de Ferro // Engenharia</span>
+        <h3>Riri Williams</h3>
+        <p>Riri mantém o Ninho respirando com peças que deveriam ter sido lixo. Bombas de água, filtros, portas, transmissores e o Protocolo de Retorno dependem de sua capacidade de fazer máquinas obedecerem por mais algumas horas. Ela sabe que todo reparo é provisório, mas também sabe que provisório é apenas outra palavra para aquilo que ainda não morreu.</p>
+      </div>
+      <i class="member-line"></i>
+    </article>
+<article class="member-card reveal" tabindex="0">
+      <div class="member-sigil">FR</div>
+      <div class="member-copy">
+        <span>Powerhouse // Escuta do Eixo</span>
+        <h3>Franklin Richards</h3>
+        <p>Franklin ouve a estrutura do mundo como outros ouvem trovões atrás das montanhas. No Ninho, aprende a limitar alterações pequenas, porque qualquer gesto maior pode chamar a atenção do Arquiteto Fraturado. Luke lhe entregou o centro do mapa fragmentado sem explicar por quê; talvez porque algumas portas só existam para quem consegue imaginar que a parede poderia ter sido diferente.</p>
+      </div>
+      <i class="member-line"></i>
+    </article>
+<article class="member-card reveal" tabindex="0">
+      <div class="member-sigil">VR</div>
+      <div class="member-copy">
+        <span>Miss Fantástica // Estratégia</span>
+        <h3>Valéria Richards</h3>
+        <p>Valéria transforma fome, distância e probabilidade em decisões que pessoas reais precisarão suportar. Cresceu entre cálculos que tratavam vidas como resultados e agora tenta usar a mesma linguagem contra quem a ensinou. Ela não promete que um plano salvará todos. Promete apenas que cada perda será vista, contada e lembrada como escolha, nunca como acidente administrativo.</p>
+      </div>
+      <i class="member-line"></i>
+    </article>
+<article class="member-card reveal" tabindex="0">
+      <div class="member-sigil">AC</div>
+      <div class="member-copy">
+        <span>Estrela Quebrada // Rotas</span>
+        <h3>América Chavez</h3>
+        <p>América não abre o multiverso. Abre passagens pequenas, perigosas e curtas, suficientes para atravessar duas grades, uma parede ou os últimos metros entre um ferido e a segurança. Depois de ver o vazio pressionando a Redoma, aprendeu que escapar não é o mesmo que vencer. Seu heroísmo está em permanecer tempo bastante para abrir a porta outra vez.</p>
+      </div>
+      <i class="member-line"></i>
+    </article>
+<article class="member-card reveal" tabindex="0">
+      <div class="member-sigil">LL</div>
+      <div class="member-copy">
+        <span>Deus do Trovão // Proteção de rotas</span>
+        <h3>Loki Laufeyson</h3>
+        <p>Loki retornou jovem demais para carregar toda a culpa do deus que morreu e velho demais para acreditar em inocência. Treina com uma centelha que deveria ter desaparecido com Thor e protege rotas asgardianas entre tempestades secas. As runas que Luke o obrigou a memorizar eram coordenadas; agora cada raio que convoca também pode denunciar onde os sobreviventes se escondem.</p>
+      </div>
+      <i class="member-line"></i>
+    </article>
+      </div>
+    </section>
+
+    <section class="closing reveal">
+      <div class="closing-signal" aria-hidden="true"><i></i><i></i><i></i></div>
+      <span>MARCO ZERO // APÓS A TERCEIRA MORTE</span>
+      <h2>A Regência acredita que matou os Defensores.</h2>
+      <p>
+        Na Fornalha, a morte de um líder não encerra uma caravana enquanto alguém ainda souber para onde levar os feridos. Os portões do Ninho permanecem abertos. Os fragmentos do mapa começam a responder uns aos outros. A história dos Jovens Defensores começa no instante em que sobreviver deixa de ser suficiente.
+      </p>
+      <a href="https://universoaxial.tumblr.com/cronologia" target="_top"><span>Consultar a Cronologia</span><i>→</i></a>
+    </section>
+
+    <footer class="site-footer">
+      <span>MARVEL'S AXIAL // AMBIENTAÇÃO</span>
+      <a href="#fornalha">RETORNAR À FORNALHA ↑</a>
+      <span>ARQUIVOS DE CAMPO // 06</span>
+    </footer>
+  </main>
+
+  <noscript>
+    <div class="noscript">
+      O JavaScript está desativado. O conteúdo permanece disponível, mas os arquivos interativos não poderão alternar seus registros.
+    </div>
+  </noscript>
+
+  <script>
+    window.AXIAL_AMBIENCE = {"caravans": [{"code": "C-01", "name": "Defensores", "status": "ATIVA // ABRIGO E RESGATE", "ideal": "NINGUÉM FICA PARA TRÁS", "text": "Os Defensores transformaram uma caravana de veteranos em uma promessa de retorno. Sob Luke Cage, suas rotas eram escolhidas pela quantidade de pessoas que poderiam ser retiradas, não pela riqueza que seria recuperada. Depois de sua execução, o Ninho de Cinzas permanece como base fixa e coração móvel: os veículos saem, os batedores desaparecem entre as torres, mas os portões continuam abertos para quem ainda consegue chegar. Seu ideal parece simples até a água acabar, os feridos ocuparem todas as macas e alguém precisar decidir se salvar um desconhecido vale colocar toda a caravana em risco."}, {"code": "C-02", "name": "Aniquiladores", "status": "ATIVA // ROTA DE IMPACTO", "ideal": "ABRIR CAMINHO ONDE NENHUM CAMINHO SOBROU", "text": "Os Aniquiladores descendem de campeões, soldados cósmicos despojados de seus impérios e sobreviventes de guerras que já não cabem no céu fechado da Terra Axial. Eles viajam com motores grandes demais, armas reconstruídas de destroços orbitais e uma reputação que costuma chegar antes da poeira. Aceitam atravessar bloqueios, enxames de drones e zonas irradiadas quando uma passagem precisa existir apenas uma vez. Para eles, a sobrevivência não é delicada: é uma colisão calculada contra tudo que insiste em permanecer fechado."}, {"code": "C-03", "name": "Conquistadores", "status": "HOSTIL // DOMÍNIO TERRITORIAL", "ideal": "A ESTRADA PERTENCE A QUEM CONSEGUE MANTÊ-LA", "text": "Os Conquistadores não atravessam a Fornalha; dividem-na em posses. Tomam poços, pontes, depósitos e antigas estações de minério, marcando o metal com selos que mudam conforme o comandante da estação muda de nome. Oferecem proteção, mas cobram água, combustível, crianças aptas ao combate ou campeões para a arena. Seus líderes tratam mapas como coroas e acreditam que controlar uma rota é possuir todas as pessoas obrigadas a utilizá-la. Foi uma coluna dos Conquistadores que tornou o nome de Luke Cage uma sentença aberta."}, {"code": "C-04", "name": "Irmandade", "status": "ATIVA // PROTEÇÃO MUTANTE", "ideal": "NENHUM MUTANTE SERÁ ENTREGUE", "text": "A Irmandade reúne mutantes expulsos de cidades licenciadas, famílias que recusaram a triagem genética e veteranos que aprenderam a reconhecer o som dos coletores antes que eles apareçam. Suas carrocerias são revestidas com placas arrancadas de laboratórios e seus acampamentos nunca permanecem no mesmo lugar durante duas noites. Protegem nomes, linhagens e crianças, mas a proteção é severa: quem ameaça revelar uma rota descobre que a Irmandade possui uma memória mais longa que qualquer tribunal da H.A.M.M.E.R."}, {"code": "C-05", "name": "Os Sinistros", "status": "HOSTIL // CONTRATOS ESPECIALIZADOS", "ideal": "TODA FRAQUEZA PODE SER TRANSFORMADA EM MERCADO", "text": "Conhecidos nos registros antigos como Sexteto Sinistro, os Sinistros são seis funções antes de serem seis pessoas. O caçador, o químico, o engenheiro, o infiltrador, o demolidor e o carcereiro podem mudar de rosto, mas a estrutura permanece. Eles capturam campeões, recuperam tecnologias, cobram dívidas e vendem soluções para problemas que muitas vezes ajudaram a criar. Seus contratos oferecem precisão em um território de caos; a cláusula não escrita é que todo cliente termina devendo algo que ainda não sabia possuir."}, {"code": "C-06", "name": "Fugitivos", "status": "CLANDESTINA // MENORES NÃO REGISTRADOS", "ideal": "NENHUM FILHO PERTENCE AO PROJETO QUE O CRIOU", "text": "Os Fugitivos começaram como filhos de cientistas, cultistas, industriais e agentes que descobriram tarde demais o preço pago por suas famílias. Na Fornalha, acolhem jovens escapados de laboratórios, linhagens programadas e herdeiros que recusaram o lugar preparado para eles. Viajam em comboios pequenos, sem símbolos fixos, usando códigos domésticos e tecnologias que somente alguém criado dentro do sistema saberia sabotar. Seu ideal não é inocência. É o direito de escolher quem serão depois de conhecerem aquilo que os pais fizeram."}, {"code": "C-07", "name": "Campeões", "status": "ATIVA // PRESTÍGIO POPULAR", "ideal": "A VITÓRIA SÓ VALE QUANDO COMPRA UM AMANHÃ PARA TODOS", "text": "Os Campeões são vencedores de arenas menores, médicos de combate, carregadores e antigos ídolos que decidiram usar o prestígio como escudo coletivo. Entram nos Torneios para conquistar água, perdão de dívidas e corredores de passagem para comunidades sem representante. A multidão os ama porque ainda lutam como se o resultado pudesse ser justo; a H.A.M.M.E.R. os tolera porque audiência continua sendo moeda. Entre eles, a pior acusação não é perder uma luta. É vencer para si mesmo."}, {"code": "C-08", "name": "Atlas", "status": "ATIVA // CARTOGRAFIA E INTELIGÊNCIA", "ideal": "O TERRITÓRIO PERTENCE A QUEM CONSEGUE LEMBRÁ-LO", "text": "Atlas, nome herdado dos antigos Agentes Atlas, mantém mapas que contradizem os drones e arquivos que registram cidades apagadas pela manipulação gráfica. Seus integrantes misturam arqueologia, espionagem, ciência obsoleta e tecnologias de épocas que a Regência prefere tratar como mitos. Não conquistam rotas; preservam a memória delas. Para Atlas, cada poço oculto, túnel soterrado e nome verdadeiro é uma arma contra o poder que depende de convencer todos de que o mundo sempre teve a forma atual."}, {"code": "C-09", "name": "Carrascos", "status": "LICENCIADA // EXECUÇÃO E COBRANÇA", "ideal": "TODA DÍVIDA TERMINA QUANDO O DEVEDOR TERMINA", "text": "Os Carrascos possuem autorização para fazer aquilo que outras caravanas fariam escondidas. Cobram tributos atrasados, conduzem prisioneiros, recuperam desertores e executam sentenças longe das câmeras principais. Carregam armas pesadas, correntes codificadas e mandados que podem ser reescritos depois do corpo esfriar. Alguns acreditam que servem à ordem; outros apenas apreciam um mundo em que crueldade acompanhada de documento é confundida com justiça."}, {"code": "C-10", "name": "Novos Guerreiros", "status": "ATIVA // INTERVENÇÃO JOVEM", "ideal": "SER VISTO TAMBÉM PODE SER UMA FORMA DE RESISTÊNCIA", "text": "Os Novos Guerreiros são jovens demais para lembrar do mundo anterior e orgulhosos demais para aceitar que isso os torne menores. Pintam veículos, invadem transmissões e transformam resgates em mensagens públicas para contrariar a propaganda que apresenta a Fornalha como território sem heróis. Sua coragem aproxima comunidades que já haviam desistido umas das outras, mas também os empurra para riscos que veteranos reconhecem como armadilhas. Eles acreditam que desaparecer é exatamente o que a Regência deseja."}, {"code": "C-11", "name": "Mestres do Terror", "status": "HOSTIL // SABOTAGEM E EXTORSÃO", "ideal": "TODO PODER SE CURVA AO MEDO CORRETO", "text": "Os Mestres do Terror não precisam dominar um território quando conseguem dominar a expectativa de quem vive nele. Sabotam filtros, envenenam rumores, encenam ataques e depois vendem proteção contra a próxima tragédia. Seus integrantes são antigos vilões, especialistas desacreditados e sobreviventes que descobriram que o medo viaja mais depressa que qualquer caravana. Eles raramente permanecem para governar. Preferem deixar comunidades inteiras governando a si mesmas em benefício deles."}, {"code": "C-12", "name": "Hydras Vermelhas", "status": "INFILTRADA // CÉLULAS PARAMILITARES", "ideal": "NENHUMA CABEÇA É MAIOR QUE A ORGANIZAÇÃO", "text": "As Hydras Vermelhas são uma rede de células que ocupa oficinas, comboios médicos, postos de troca e pequenas milícias sem revelar a extensão do corpo ao qual pertencem. Misturam disciplina da antiga Hydra com símbolos vermelhos apropriados da nova ordem, recrutando pessoas que confundem pertencimento com salvação. Quando uma célula é descoberta, as demais negam conhecê-la e utilizam sua queda como prova de lealdade. Seu ideal promete continuidade; na prática, exige que toda identidade possa ser sacrificada para preservar a máquina."}], "hotspots": [{"code": "01", "title": "Pátio Central", "text": "O coração público do Ninho. É onde caravanas descarregam feridos, onde a água é medida e onde decisões impossíveis precisam ser anunciadas diante de todos. Depois de Luke, o pátio deixa de ser apenas área de recepção e se torna o lugar onde Kamala aprende que abrir os portões também significa aceitar os mortos que chegam com os vivos."}, {"code": "02", "title": "Enfermaria", "text": "Macas improvisadas, aparelhos reconstruídos e medicamentos guardados em caixas que já tiveram outras funções. A enfermaria não cura a Fornalha; compra tempo. Riri mantém os equipamentos funcionando, enquanto Shuri decide quais recursos serão usados agora e quais precisam permanecer intactos para uma emergência ainda pior."}, {"code": "03", "title": "Corredor Oeste", "text": "A passagem entre o setor civil e os depósitos de combustível. Estreita o bastante para ser defendida, larga o bastante para se tornar um túmulo coletivo quando as portas fecham. Toda pessoa do Ninho conhece o corredor e evita perguntar quem terá autoridade para selá-lo durante um ataque."}, {"code": "04", "title": "Túneis de Evacuação", "text": "Rotas subterrâneas usadas por crianças, feridos e pessoas que não podem aparecer nos registros. Algumas terminam em sucata; outras ligam-se ao Protocolo de Retorno de Riri ou às portas curtas de América. Nenhum mapa contém todas as saídas, porque Luke acreditava que uma rota completa era apenas uma confissão esperando interrogatório."}, {"code": "05", "title": "Oficina e Rádio", "text": "A oficina de Riri divide paredes com o rádio clandestino. Metal queimado, cabos, placas de memória e vozes chegam ao mesmo lugar. É ali que o Ninho escuta caravanas perdidas, avisos de torres e gravações que talvez pertençam a continuidades anteriores. A oficina conserta máquinas; o rádio tenta consertar a certeza de que alguém ainda responde."}]};
+  </script>
+  <script src="app.js?v=20260721-amb1"></script>
+</body>
+</html>
